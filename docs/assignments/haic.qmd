@@ -16,7 +16,7 @@ You may complete the project with your agent unpublished. Publishing or sharing 
 
 ## Check-in 1 – Microsoft Practice Exercise (5 points)
 
-Complete Microsoft's [Create a Benefits Information Agent exercise](https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/Labs/01-create-benefits-agent.html).
+Work through the instructional units in [Create Instruction-Driven Agents in Microsoft Copilot Studio](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/) before completing Microsoft's [Create a Benefits Information Agent exercise](https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/Labs/01-create-benefits-agent.html).
 
 **Submit on Canvas using Text Entry.** Include one screenshot showing the practice agent responding in **Preview** and a brief reflection on what you learned from building or testing it.
 
@@ -56,12 +56,12 @@ For each example, include the **prompt**, **expected behavior**, and **actual re
 
 Use the version you settled on in Preview for the formal evaluation. In **Evaluate**, run:
 
-- **10 single-response cases.**
-- **3 multi-turn conversations**, with **2–3 rounds each**. A round is one user message and one agent reply. Use related user messages so you can evaluate how the agent handles a follow-up or new information.
+- **At least 10 single-response cases.**
+- **At least 3 multi-turn conversations**, with **2–3 rounds each**. A round is one user message and one agent reply. Use related user messages so you can evaluate how the agent handles a follow-up or new information.
 
 You may generate test cases automatically, write them yourself, or combine the two approaches. Briefly explain how you chose the cases and what they are intended to test.
 
-In your report, analyze **three single-response cases and one multi-turn conversation**. Compare the expected behavior with what the agent actually did. For the multi-turn case, explain how the agent handled the context from earlier turns. Use your findings to describe what you would change next and how you would test that change.
+In your report, analyze **three single-response cases and one multi-turn conversation**. Compare the expected behavior with what the agent actually did. For the multi-turn case, explain how the agent handled the context from earlier turns. Use your findings to describe what you would change next and how you would test that change. You do not need to implement the change or rerun the evaluation for this assignment.
 
 Export the complete results of both evaluations as CSV files.
 
@@ -74,7 +74,7 @@ Submit these materials together in **one final Canvas submission**:
 
 1. **Word report (.docx)** using the template below.
 2. **Knowledge documents** actually used by your agent.
-3. **Evaluation CSV files** with all 10 single-response cases and all 3 multi-turn conversations.
+3. **Evaluation CSV files** with the complete results, including at least 10 single-response cases and at least 3 multi-turn conversations.
 4. **Short screen recording** (about 1–2 minutes). Show the final Instructions and Knowledge configuration, run one representative case in Preview, and open the completed Evaluate results summary.
 
 ## Word Report Template
@@ -87,7 +87,7 @@ Name your agent. In about 60–80 words, describe its intended users, task, and 
 
 ### 2. Knowledge Sources
 
-List the fictional documents you used. In about 30–50 words, explain how you created the materials and what they help the agent do. If you generated a document with AI, include the prompt used to generate it.
+List the titles of the fictional documents you used. In about 30–50 words, explain how you created the materials and what they help the agent do. If you generated a document with AI, include the prompt used to generate it.
 
 ### 3. Preview Tests and Revisions
 
@@ -102,7 +102,13 @@ Use about 80–120 words total to explain what each round showed and why you rev
 
 ### 4. Evaluation Results and Next Steps
 
-Briefly explain how you chose your evaluation cases. Analyze **three single-response cases** (about 40–60 words each) and **one multi-turn conversation** (about 70–100 words). For each, describe what you expected, what happened, and your judgment. For the multi-turn conversation, address how earlier turns, a follow-up, or new information affected the response.
+Briefly explain how you chose your evaluation cases. Analyze **three single-response cases** (about 40–60 words each) and **one multi-turn conversation** (about 70–100 words). For each, include the following.
+
+- **Expected behavior.** State what you expected the agent to do.
+- **Actual exchange.** Paste the prompt and the agent's actual reply for each single-response case. For the multi-turn conversation, paste all user messages and agent replies in order.
+- **Analysis.** Compare the expected behavior with the actual response and explain your judgment. For the multi-turn conversation, address how earlier turns, a follow-up, or new information affected the response.
+
+The pasted exchanges do not count toward the suggested analysis length. Screenshots are not required for this section.
 
 In about 40–60 words, identify a finding that informs your next step, what you would change, and how you would test that change.
 
