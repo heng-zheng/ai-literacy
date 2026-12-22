@@ -42,7 +42,7 @@ website:
           - text: "Module 13"
             href: modules/ml-applications/mla-content.qmd
           - text: "Module 14"
-            href: modules/project-workshop/workshop-content.qmd
+            href: modules/future-of-ai/future-content.qmd
           - text: "Module 15"
             href: modules/final-project/fproject-content.qmd
       - text: "AI Watchlist"
@@ -98,7 +98,7 @@ website:
                   href: modules/llms/llm-discussion.qmd
                 - text: "Readings"
                   href: modules/llms/llm-readings.qmd
-            - section: "Module 6: Prompting"
+            - section: "Module 6: Prompting and Context"
               contents:
                 - text: "Content"
                   href: modules/prompting/prompt-content.qmd
@@ -163,11 +163,11 @@ website:
             - section: "Module 14: Future of AI"
               contents:
                 - text: "Content"
-                  href: modules/project-workshop/workshop-content.qmd
+                  href: modules/future-of-ai/future-content.qmd
                 - text: "Discussion"
-                  href: modules/project-workshop/workshop-discussion.qmd
+                  href: modules/future-of-ai/future-discussion.qmd
                 - text: "Readings"
-                  href: modules/project-workshop/workshop-readings.qmd
+                  href: modules/future-of-ai/future-readings.qmd
             - section: "Module 15: Final Project Submission"
               contents:
                 - text: "Content"

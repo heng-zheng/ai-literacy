@@ -52,7 +52,7 @@ Materials on this site may be revised or expanded as the course progresses.
 [Readings](modules/llms/llm-readings.qmd)
 </div>
 
-**Module 6: Prompt Engineering** 
+**Module 6: Prompting and Context** 
 <div style="margin-left: 1.5rem;"> 
 [Content](modules/prompting/prompt-content.qmd) ·
 [Discussion](modules/prompting/prompt-discussion.qmd) ·
@@ -112,9 +112,9 @@ Materials on this site may be revised or expanded as the course progresses.
 
 **Module 14: Future of AI**  
 <div style="margin-left: 1.5rem;">
-[Content](modules/project-workshop/workshop-content.qmd) ·
-[Discussion](modules/project-workshop/workshop-discussion.qmd) ·
-[Readings](modules/project-workshop/workshop-readings.qmd)
+[Content](modules/future-of-ai/future-content.qmd) ·
+[Discussion](modules/future-of-ai/future-discussion.qmd) ·
+[Readings](modules/future-of-ai/future-readings.qmd)
 </div>
 
 **Module 15: Final Project Submission**  
