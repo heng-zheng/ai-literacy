@@ -41,81 +41,80 @@ Materials on this site may be revised or expanded as the course progresses.
 [Readings](modules/ai-society/society-readings.qmd)
 </div>
 
-**Part 1 Assignment:** [Exploring an AI Tool for Information Work](assignments/explore-ai-tool.qmd)
+**Assignment 1:** [Exploring an AI Tool for Information Work](assignments/explore-ai-tool.qmd) (starts in Module 2, due in Module 4)
 
-### Part 2: AI Foundations
+### Part 2: Generative AI and Large Language Models
 
-**Module 5: Concepts for Understanding AI**  
-<div style="margin-left: 1.5rem;">
-[Content](modules/ai-concepts/concepts-content.qmd) ·
-[Discussion](modules/ai-concepts/concepts-discussion.qmd) ·
-[Readings](modules/ai-concepts/concepts-readings.qmd)
-</div>
-
-**Module 6: Symbolic AI**  
-<div style="margin-left: 1.5rem;">
-[Content](modules/symbolic-ai/symbolic-content.qmd) ·
-[Discussion](modules/symbolic-ai/symbolic-discussion.qmd) ·
-[Readings](modules/symbolic-ai/symbolic-readings.qmd)
-</div>
-
-**Module 7: Machine Learning Foundations**  
-<div style="margin-left: 1.5rem;">
-[Content](modules/machine-learning/ml-content.qmd) ·
-[Discussion](modules/machine-learning/ml-discussion.qmd) ·
-[Readings](modules/machine-learning/ml-readings.qmd)
-</div>
-
-**Module 8: Machine Learning Applications**  
-<div style="margin-left: 1.5rem;">
-[Content](modules/ml-applications/mla-content.qmd) ·
-[Discussion](modules/ml-applications/mla-discussion.qmd) ·
-[Readings](modules/ml-applications/mla-readings.qmd)
-</div>
-
-**Part 2 Assignment:** [Learning AI with AI](assignments/learn-with-ai.qmd)
-
-### Part 3: Generative AI and Large Language Models
-
-**Module 9: Introduction to LLMs**  
+**Module 5: Introduction to LLMs**  
 <div style="margin-left: 1.5rem;">
 [Content](modules/llms/llm-content.qmd) ·
 [Discussion](modules/llms/llm-discussion.qmd) ·
 [Readings](modules/llms/llm-readings.qmd)
 </div>
 
-**Module 10: Prompt Engineering** 
+**Module 6: Prompt Engineering** 
 <div style="margin-left: 1.5rem;"> 
 [Content](modules/prompting/prompt-content.qmd) ·
 [Discussion](modules/prompting/prompt-discussion.qmd) ·
 [Readings](modules/prompting/prompt-readings.qmd)
 </div>
 
-**Module 11: LLM-based Tools**  
+**Module 7: Generative AI Tools**  
 <div style="margin-left: 1.5rem;">
 [Content](modules/llm-tools/llmtool-content.qmd) ·
 [Discussion](modules/llm-tools/llmtool-discussion.qmd) ·
 [Readings](modules/llm-tools/llmtool-readings.qmd)
 </div>
 
-**Module 12: Concerns of AI**  
+**Module 8: Agentic AI**  
 <div style="margin-left: 1.5rem;">
-[Content](modules/ai-concerns/concerns-content.qmd) ·
-[Discussion](modules/ai-concerns/concerns-discussion.qmd) ·
-[Readings](modules/ai-concerns/concerns-readings.qmd)
+[Content](modules/agentic-ai/agentic-content.qmd)
 </div>
 
-**Module 13: AI Policy, Governance, and the Future of AI**  
+**Module 9: AI Policy and Governance**  
 <div style="margin-left: 1.5rem;">
 [Content](modules/ai-governance/governance-content.qmd) ·
 [Discussion](modules/ai-governance/governance-discussion.qmd) ·
 [Readings](modules/ai-governance/governance-readings.qmd)
 </div>
 
-**Module 14: Final Project Workshop**  
+### Part 3: AI Foundations and Final Project
+
+**Module 10: Concepts for Understanding AI**  
+<div style="margin-left: 1.5rem;">
+[Content](modules/ai-concepts/concepts-content.qmd) ·
+[Discussion](modules/ai-concepts/concepts-discussion.qmd) ·
+[Readings](modules/ai-concepts/concepts-readings.qmd)
+</div>
+
+**Module 11: Symbolic AI**  
+<div style="margin-left: 1.5rem;">
+[Content](modules/symbolic-ai/symbolic-content.qmd) ·
+[Discussion](modules/symbolic-ai/symbolic-discussion.qmd) ·
+[Readings](modules/symbolic-ai/symbolic-readings.qmd)
+</div>
+
+**Module 12: Machine Learning Foundations**  
+<div style="margin-left: 1.5rem;">
+[Content](modules/machine-learning/ml-content.qmd) ·
+[Discussion](modules/machine-learning/ml-discussion.qmd) ·
+[Readings](modules/machine-learning/ml-readings.qmd)
+</div>
+
+**Module 13: Machine Learning Applications**  
+<div style="margin-left: 1.5rem;">
+[Content](modules/ml-applications/mla-content.qmd) ·
+[Discussion](modules/ml-applications/mla-discussion.qmd) ·
+[Readings](modules/ml-applications/mla-readings.qmd)
+</div>
+
+**Assignment 2:** [Learning AI with AI](assignments/learn-with-ai.qmd) (starts in Module 10, due in Module 13)
+
+**Module 14: Future of AI**  
 <div style="margin-left: 1.5rem;">
 [Content](modules/project-workshop/workshop-content.qmd) ·
-[Discussion](modules/project-workshop/workshop-discussion.qmd)
+[Discussion](modules/project-workshop/workshop-discussion.qmd) ·
+[Readings](modules/project-workshop/workshop-readings.qmd)
 </div>
 
 **Module 15: Final Project Submission**  
@@ -124,7 +123,7 @@ Materials on this site may be revised or expanded as the course progresses.
 [Discussion](modules/final-project/fproject-discussion.qmd)
 </div>
 
-**Part 3 Assignment:**  [Human-AI Collaboration Project](assignments/haic.qmd)
+**Final Project:** [Human–AI Collaboration](assignments/haic.qmd) (starts in Module 9, check-ins in Modules 10, 12, and 14, final submission in Module 15)
 
 ---
 

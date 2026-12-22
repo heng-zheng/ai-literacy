@@ -455,142 +455,11 @@ As you read the answer, consider:
 
 :::
 
-### Agentic AI and AI agents
-
-Most early language models responded to one prompt at a time. More recent systems can also use external tools such as web search, databases, or software for specific tasks.
-
-When a system can use tools to carry out multiple steps toward a goal, it is often described as *agentic AI*. An *AI agent* is a system designed to pursue a goal by planning steps and using tools. Some agentic systems use a single agent, while others coordinate multiple agents.
-
-For example, an AI agent might search for sources on a topic, organize the results, and draft a short summary. In information work, similar systems may assist with tasks such as literature searching, document analysis, or preparing research notes.
-
-Anthropic's [Claude Cowork](https://claude.com/product/cowork) shows how an AI agent may begin to handle tasks that were previously done by separate software tools, while [OpenClaw](https://openclaw.ai/) is an example of an open and self-hosted agent platform. These examples show that agentic AI can appear in both commercial and open systems.
-
-At the same time, agentic systems can introduce additional risks. If they are connected to files, messages, or external tools, they may expose sensitive information or take unintended actions if they are not carefully configured and monitored.
-
-:::{.callout-tip title="Hands-on: Trying an AI Agent with Microsoft Copilot"}
-
-
-**Goal:** Experience how an AI agent can complete a multi-step task.
-
-In this activity you will try a research task using Microsoft Copilot.
-
-**Step 1: Access Copilot**
-
-Visit: [Microsoft 365 Copilot](https://m365.cloud.microsoft)
-
-Sign in using your University of Kentucky account.
-
-If you do not currently have access to the paid version of Copilot, the university provides licenses for students. You may request access [here](https://uky.service-now.com/techhelp?id=kb_article&sysparm_article=KB0015604).
-
-**Step 2: Try the Researcher agent**
-
-In Copilot, choose the **Researcher** option.
-
-Select **Topic report** and enter a research topic.
-
-For example:
-
-- Agentic AI in libraries
-- AI use in digital archives
-- AI tools for academic research
-
-Ask the agent to generate a report.
-
-**Step 3: Observe the agent's behavior**
-
-As the system generates the report, consider the following questions:
-
-- Does the system gather information from multiple sources?
-- Does it organize the information into sections?
-- Does it cite sources or reference materials?
-- Does it show intermediate steps, such as planning, searching, or checking citations?
-- Do those visible steps help you understand how the report is being produced?
-- Do any of the steps seem confusing, unnecessary, or misleading?
-
-**Step 4: Reflect on the results**
-
-After reading the report, consider:
-
-- Does the report appear accurate and well organized?
-- What parts of the report would you verify before using it in research?
-- How is this different from asking a chatbot a single question?
-
-This activity illustrates how agent-based systems can perform multi-step tasks such as gathering information, organizing sources, and producing structured reports.
-
-:::
-
-:::{.callout-tip title="Hands-on: Creating your own agent in Microsoft Copilot"}
-
-
-**Goal:** Build a simple agent and observe how its description and instructions shape its behavior.
-
-In this activity, you will create a small agent in Microsoft Copilot and test how it responds.
-
-You may check [Microsoft's guide to Agent Builder](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents) if needed. 
-
-**Step 1: Open Agent Builder**
-
-Open Microsoft 365 Copilot and choose **New agent**.
-
-You can create an agent in two ways:
-
-- Describe: create the agent using plain language
-- Configure: enter the name, description, and instructions manually
-
-**Step 2: Define a simple purpose**
-
-Create an agent for one specific task. Keep the scope narrow. For example, your agent might be designed to:
-
-- explain concepts from this course in plain language
-- help generate study questions for a weekly reading
-- summarize a document for LIS or ICT students
-- suggest keywords for a research topic
-
-**Step 3: Add the basic components**
-
-Give your agent:
-
-- a short name
-- a brief description
-- a few clear instructions
-
-Try to make the instructions specific. For example, tell the agent what kind of task it should perform, what audience it should assume, and what kind of answer it should produce.
-
-**Step 4: Test the agent**
-
-Use the test pane to try several prompts.
-
-Consider the following questions:
-
-- Does the agent stay within its intended role?
-- Do the instructions affect the style or structure of the response?
-- What happens if the prompt falls outside the agent's intended purpose?
-
-**Step 5: Revise and reflect**
-
-Revise the description or instructions and test the agent again.
-
-:::
 
 ### Further information
 
 - [A Multimodal World](https://huggingface.co/learn/computer-vision-course/en/unit4/multimodal-models/a_multimodal_world)
 - [GeeksforGeeks: Multimodal Large Language Models](https://www.geeksforgeeks.org/artificial-intelligence/multimodal-large-language-models/)
-- [Google: What is agentic AI?](https://cloud.google.com/discover/what-is-agentic-ai)
-- Explaining Agentic AI: The Good, the Bad & the Ugly
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/Gvt4TwGpqOs"
-        title="Explaining Agentic AI: The Good, the Bad & the Ugly"
-        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-    </iframe>
-</div>
-
-- [CNBC: AI fears pummel software stocks: Is it ‘illogical’ panic or a SaaS apocalypse?](https://www.cnbc.com/2026/02/06/ai-anthropic-tools-saas-software-stocks-selloff.html)
-- [Five Things You Should Not Do With OpenClaw](https://www.forbes.com/sites/johnwerner/2026/03/05/five-things-you-should-not-do-with-openclaw/)
-
 ## Limitations and Open Challenges
 
 Despite their rapid development, large language models still face important limitations and open challenges.
@@ -714,3 +583,137 @@ For this reason, discussions of AGI should be approached with caution. Strong pe
         allowfullscreen>
     </iframe>
 </div>
+
+## Concerns of AI
+
+In previous sections, we introduced what AI systems are and how they work, along with basic ways of interacting with them in practice. This section shifts attention to their limitations and risks. As AI becomes more common in everyday contexts, it is necessary to examine not only what these systems can do, but also the constraints and tradeoffs they bring.
+
+Some concerns are visible in the output itself, such as hallucinated facts or misleading summaries. Other concerns are less visible, such as privacy, copyright, data collection, or environmental cost.
+
+AI literacy therefore requires critical evaluation. Users need to consider what data a system relies on, what risks may arise from its use, and what must be verified before trusting or reusing its output.
+
+The concerns introduced here are not a complete list. They are examples of major issues that appear across many current AI systems. 
+
+## Privacy and data security
+
+Many AI systems collect and process user input, including prompts, uploaded files, and metadata. Users may not know what is stored, how long it is retained, or whether it is reviewed or used for model improvement.
+
+Privacy therefore becomes a core concern in AI literacy. Ease of use does not imply appropriateness. Sensitive personal, academic, workplace, legal, or health-related data require caution.
+
+Privacy is closely tied to security. A tool’s interface may appear trustworthy while its underlying processes remain unclear. In professional contexts, the key question is not only whether a task can be done, but whether the data should be entered into the system at all.
+
+For information organizations, this issue is critical. Libraries, universities, and archives often handle confidential or protected records. A convenient AI tool is not always an appropriate one.
+
+:::{.callout-tip title="Hands-on: Do you know AI is collecting your data?"}
+
+	
+Think about how you usually use tools like ChatGPT, Gemini, Claude, or Copilot.
+	
+Consider:
+	
+* What kinds of information have you entered into these tools?
+* When you type something, what do you think happens to that data?
+* Do you assume:
+	
+  * it is stored?
+  * it is used to improve the system?
+  * it disappears after the session?
+	
+Now think more concretely:
+	
+* Have you ever entered anything that could be:
+	
+  * personal
+  * student-related
+  * workplace or institutional
+  * sensitive or confidential
+	
+**Reflection:**
+	
+* Before this, did you actively think about where your data goes?
+* What assumptions were you making?
+* Do you feel comfortable with those assumptions now?
+
+:::
+
+:::{.callout-tip title="Hands-on: How do AI tools actually handle your data?"}
+
+
+**Goal:**  
+Understand how AI tools you actually use handle your data, and what control you have over that process.
+
+Choose one AI tool that you personally use or are likely to use. Go to its privacy, data, or settings page and explore how it handles user data (e.g., [ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq), [Gemini](https://support.google.com/gemini/answer/13594961), [Claude](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training), or others).  
+
+As you explore, focus on the following questions:
+
+- Can you turn off the use of your data for model training?
+- If you turn it off, does anything else change (e.g., chat history, features, integrations)?
+- Can you delete past conversations or activity?
+- Is any data still temporarily stored even after settings are turned off?
+
+After exploring your chosen tool, briefly reflect on:
+
+- How much control does this tool actually give you over your data?
+- Are the settings easy to find and understand?
+- Are there any tradeoffs (e.g., losing features vs. protecting privacy)?
+
+**Note:** These settings and policies can change over time. Always rely on the current official documentation rather than screenshots or summaries.
+
+:::
+
+**Further information**
+
+- [Your Personal Information Is Probably Being Used to Train Generative AI Models](https://www.scientificamerican.com/article/your-personal-information-is-probably-being-used-to-train-generative-ai-models/)
+
+- [Be Careful What You Tell Your AI Chatbot](https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot)
+
+- [University of Kentucky: What to know about AI safety and Microsoft Copilot at UK](https://its.uky.edu/news/what-know-about-ai-safety-and-microsoft-copilot-uk)
+
+## Hallucinations and confabulations
+
+Generative AI can produce fluent and convincing text even when it is wrong.
+
+Some errors are easy to spot, such as invented sources or incorrect facts. Others are subtle, such as summaries that distort meaning or citations with small but critical mistakes. Outputs may also mix correct and incorrect information.
+
+Fluency can mislead. Clear and confident language may be trusted too quickly, especially in academic or professional contexts.
+
+Reliability is therefore a literacy issue. Users need to verify claims, check sources, compare outputs, and recognize uncertainty.
+
+**Further information**
+
+- [Anthropic: Tracing the thoughts of a large language model](https://www.anthropic.com/research/tracing-thoughts-language-model)
+- [OpenAI: Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/)
+- [The Promethean Dilemma of AI at the Intersection of Hallucination and Creativity](https://cacm.acm.org/opinion/the-promethean-dilemma-of-ai-at-the-intersection-of-hallucination-and-creativity/)
+- [New study warns of risks in AI chatbots giving medical advice](https://www.ox.ac.uk/news/2026-02-10-new-study-warns-risks-ai-chatbots-giving-medical-advice)
+
+## Copyright, ownership, and training data
+
+AI systems raise questions about copyright, licensing, and ownership, both for training data and for generated output.
+
+Training data is often drawn from large collections of text, images, audio, or code. Users usually do not know what was included, whether permission was obtained, or how materials were licensed.
+
+
+In academic publishing, this issue is already reflected in policy. Many publishers, such as [Springer](https://link.springer.com/brands/springer/journal-policies#Artificial%20intelligence%20(AI)), do not allow AI systems to be listed as authors. AI tools may be used in the research or writing process, but responsibility for the content must remain with human authors. Also see [COPE's position](https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools). 
+
+**Further information**
+
+- [Anthropic Wins on Fair Use for Training its LLMs; Loses on Building a “Central Library” of Pirated Books](https://www.authorsalliance.org/2025/06/24/anthropic-wins-on-fair-use-for-training-its-llms-loses-on-building-a-central-library-of-pirated-books/)
+- [Authors Guild on AI](https://authorsguild.org/advocacy/artificial-intelligence/)
+
+## Other concerns
+
+The concerns discussed above are not the only ones. AI systems can also raise other issues that deserve attention, especially when they are adopted broadly across education, workplaces, and public communication.
+
+One concern is overreliance. Students or workers may begin using AI not only as a support tool, but as a default way of completing tasks, such as reading and writing. Excessive reliance on AI may lead to [psychosis](https://en.wikipedia.org/wiki/Chatbot_psychosis).
+
+Another concern is unequal language support. Many AI systems perform much better in high-resource languages such as English than in low-resource languages. For example, translation quality may be noticeably weaker, or search results may be less reliable. This can limit access and reduce the usefulness of AI tools for some users. As a result, AI may expand access in some settings while reinforcing inequality in others.
+
+**Further information**
+
+- [Uncovering inequalities in new knowledge learning by large language models across different languages](https://doi.org/10.1073/pnas.2514626122)
+- [Nearly all Seoul students use generative AI](https://www.koreaherald.com/article/10652914)
+- [Mind the (Language) Gap: Mapping the Challenges of LLM Development in Low-Resource Language Contexts](https://hai.stanford.edu/policy/mind-the-language-gap-mapping-the-challenges-of-llm-development-in-low-resource-language-contexts)
+
+- [Rise of Concerns About AI: Reflections and Directions](https://cacm.acm.org/opinion/rise-of-concerns-about-ai/)
+- [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](https://doi.org/10.1145/3442188.3445922)
+- [Teaching AI Ethics by Leon Furze](https://leonfurze.com/ai-ethics/)

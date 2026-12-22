@@ -23,3 +23,9 @@ Please submit all graded work via Canvas. Participation requirements and grading
 - [The AI Index Report by Stanford](https://hai.stanford.edu/ai-index/2025-ai-index-report)
 - [Industrial Policy for the Intelligence Age: Ideas to Keep People First](https://openai.com/index/industrial-policy-for-the-intelligence-age/)
 - [Claude’s Constitution](https://www.anthropic.com/constitution)
+
+- [Transparency in AI is on the Decline](https://hai.stanford.edu/news/transparency-in-ai-is-on-the-decline)
+
+- [Artificial intelligence algorithm bias in information retrieval systems and its implication for library and information science professionals: A scoping review](https://doi.org/10.1080/07317131.2025.2512282)
+
+- [How We Analyzed the COMPAS Recidivism Algorithm](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm), also see the [dataset](https://www.kaggle.com/datasets/danofer/compass)

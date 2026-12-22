@@ -94,3 +94,25 @@ Please submit all graded work via Canvas. Participation requirements and grading
         allowfullscreen>
     </iframe>
 </div>
+
+- [Your Personal Information Is Probably Being Used to Train Generative AI Models](https://www.scientificamerican.com/article/your-personal-information-is-probably-being-used-to-train-generative-ai-models/)
+
+- [Be Careful What You Tell Your AI Chatbot](https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot)
+
+- [University of Kentucky: What to know about AI safety and Microsoft Copilot at UK](https://its.uky.edu/news/what-know-about-ai-safety-and-microsoft-copilot-uk)
+
+- [Anthropic: Tracing the thoughts of a large language model](https://www.anthropic.com/research/tracing-thoughts-language-model)
+- [OpenAI: Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/)
+- [The Promethean Dilemma of AI at the Intersection of Hallucination and Creativity](https://cacm.acm.org/opinion/the-promethean-dilemma-of-ai-at-the-intersection-of-hallucination-and-creativity/)
+- [New study warns of risks in AI chatbots giving medical advice](https://www.ox.ac.uk/news/2026-02-10-new-study-warns-risks-ai-chatbots-giving-medical-advice)
+
+- [Anthropic Wins on Fair Use for Training its LLMs; Loses on Building a “Central Library” of Pirated Books](https://www.authorsalliance.org/2025/06/24/anthropic-wins-on-fair-use-for-training-its-llms-loses-on-building-a-central-library-of-pirated-books/)
+- [Authors Guild on AI](https://authorsguild.org/advocacy/artificial-intelligence/)
+
+- [Uncovering inequalities in new knowledge learning by large language models across different languages](https://doi.org/10.1073/pnas.2514626122)
+- [Nearly all Seoul students use generative AI](https://www.koreaherald.com/article/10652914)
+- [Mind the (Language) Gap: Mapping the Challenges of LLM Development in Low-Resource Language Contexts](https://hai.stanford.edu/policy/mind-the-language-gap-mapping-the-challenges-of-llm-development-in-low-resource-language-contexts)
+
+- [Rise of Concerns About AI: Reflections and Directions](https://cacm.acm.org/opinion/rise-of-concerns-about-ai/)
+- [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](https://doi.org/10.1145/3442188.3445922)
+- [Teaching AI Ethics by Leon Furze](https://leonfurze.com/ai-ethics/)

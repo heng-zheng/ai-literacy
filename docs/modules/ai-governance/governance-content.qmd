@@ -2,7 +2,7 @@
 sidebar: modules
 ---
 
-# Module 13 Content: AI Governance and the Future of AI
+# Module 9 Content: AI Policy and Governance
 
 AI systems introduce risks that individual users cannot manage alone. Governance addresses these issues through rules, institutional practices, and shared standards.
 
@@ -145,44 +145,16 @@ There is no single solution that resolves all of these tensions.
 - [AI Governance at the Frontier](https://cset.georgetown.edu/publication/ai-governance-at-the-frontier/)
 - [Mapping the AI Governance Landscape: Pilot Test and Update](https://airisk.mit.edu/blog/mapping-the-ai-governance-landscape-pilot-test-and-update)
 
-## Future of AI
+## Bias, fairness, transparency, and explainability
 
-### Reports and large-scale perspectives
+AI systems can reflect bias in the data they are trained on and in the ways they are designed or evaluated. As a result, a system may appear neutral while still producing uneven outcomes.
 
-Industry and research reports provide overviews of AI development, such as the [The AI Index Report by Stanford](https://hai.stanford.edu/ai-index/2025-ai-index-report). These reports track trends in investment, performance, and adoption.
+This matters for fairness, transparency, and explainability. If users are affected by a system without understanding how it works, trust and accountability become harder. In information organizations, this is especially relevant in areas such as search, ranking, recommendation, and decision support.
 
-### Expert and industry perspectives
+**Further information**
 
-Different people describe the future of AI in different ways. Examples include industry leaders, researchers, and engineers. These perspectives are not neutral. They reflect different assumptions about risk, control, and progress.
+- [Transparency in AI is on the Decline](https://hai.stanford.edu/news/transparency-in-ai-is-on-the-decline)
 
-Some commonly discussed directions include:
+- [Artificial intelligence algorithm bias in information retrieval systems and its implication for library and information science professionals: A scoping review](https://doi.org/10.1080/07317131.2025.2512282)
 
-- [multimodal systems](https://en.wikipedia.org/wiki/Multimodal_learning)
-- [agentic AI](https://en.wikipedia.org/wiki/AI_agent)
-- [orbital AI infrastructure](https://en.wikipedia.org/wiki/Space-based_data_center)
-
-These developments affect how information is created, accessed, and managed.
-
-:::{.callout-tip title="In-class activity: AI futures in practice"}
-
-
-Find a recent talk, podcast, or interview where someone discusses AI trends or issues.
-
-You may use suggested examples or choose your own.
-
-- [Karen Hao - AI Whistleblower: We Are Being Gaslit By AI Companies, They’re Hiding The Truth!](https://www.youtube.com/watch?v=Cn8HBj8QAbk)
-- [Demis Hassabis - The future of intelligence](https://www.youtube.com/watch?v=PqVbypvxDto)
-- [Yann LeCun - "LLMs Are A Dead End": An Exclusive Interview With The Genius Father of AI](https://www.youtube.com/watch?v=XnnnAx5lrx8&t=1s)
-- [Eric Schmidt - Ex Google CEO: AI Can Create Deadly Viruses! If We See This, We Must Turn Off AI!](https://www.youtube.com/watch?v=2Zg--ouGl7c)
-
-As you listen, focus on:
-    
-- what kind of trends is being described  
-- what problems are emphasized or ignored  
-- what assumptions are made about users, institutions, or society  
-
-Think about:
-    
-- whether this perspective seems realistic  
-- how it might relate to your field  
-:::
+- [How We Analyzed the COMPAS Recidivism Algorithm](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm), also see the [dataset](https://www.kaggle.com/datasets/danofer/compass)

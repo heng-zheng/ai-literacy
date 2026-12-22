@@ -1,0 +1,139 @@
+---
+sidebar: modules
+---
+
+# Module 8 Content: Agentic AI
+
+## Agentic AI and AI agents
+
+Most early language models responded to one prompt at a time. More recent systems can also use external tools such as web search, databases, or software for specific tasks.
+
+When a system can use tools to carry out multiple steps toward a goal, it is often described as *agentic AI*. An *AI agent* is a system designed to pursue a goal by planning steps and using tools. Some agentic systems use a single agent, while others coordinate multiple agents.
+
+For example, an AI agent might search for sources on a topic, organize the results, and draft a short summary. In information work, similar systems may assist with tasks such as literature searching, document analysis, or preparing research notes.
+
+Anthropic's [Claude Cowork](https://claude.com/product/cowork) shows how an AI agent may begin to handle tasks that were previously done by separate software tools, while [OpenClaw](https://openclaw.ai/) is an example of an open and self-hosted agent platform. These examples show that agentic AI can appear in both commercial and open systems.
+
+At the same time, agentic systems can introduce additional risks. If they are connected to files, messages, or external tools, they may expose sensitive information or take unintended actions if they are not carefully configured and monitored.
+
+:::{.callout-tip title="Hands-on: Trying an AI Agent with Microsoft Copilot"}
+
+
+**Goal:** Experience how an AI agent can complete a multi-step task.
+
+In this activity you will try a research task using Microsoft Copilot.
+
+**Step 1: Access Copilot**
+
+Visit: [Microsoft 365 Copilot](https://m365.cloud.microsoft)
+
+Sign in using your University of Kentucky account.
+
+If you do not currently have access to the paid version of Copilot, the university provides licenses for students. You may request access [here](https://uky.service-now.com/techhelp?id=kb_article&sysparm_article=KB0015604).
+
+**Step 2: Try the Researcher agent**
+
+In Copilot, choose the **Researcher** option.
+
+Select **Topic report** and enter a research topic.
+
+For example:
+
+- Agentic AI in libraries
+- AI use in digital archives
+- AI tools for academic research
+
+Ask the agent to generate a report.
+
+**Step 3: Observe the agent's behavior**
+
+As the system generates the report, consider the following questions:
+
+- Does the system gather information from multiple sources?
+- Does it organize the information into sections?
+- Does it cite sources or reference materials?
+- Does it show intermediate steps, such as planning, searching, or checking citations?
+- Do those visible steps help you understand how the report is being produced?
+- Do any of the steps seem confusing, unnecessary, or misleading?
+
+**Step 4: Reflect on the results**
+
+After reading the report, consider:
+
+- Does the report appear accurate and well organized?
+- What parts of the report would you verify before using it in research?
+- How is this different from asking a chatbot a single question?
+
+This activity illustrates how agent-based systems can perform multi-step tasks such as gathering information, organizing sources, and producing structured reports.
+
+:::
+
+:::{.callout-tip title="Hands-on: Creating your own agent in Microsoft Copilot"}
+
+
+**Goal:** Build a simple agent and observe how its description and instructions shape its behavior.
+
+In this activity, you will create a small agent in Microsoft Copilot and test how it responds.
+
+You may check [Microsoft's guide to Agent Builder](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents) if needed. 
+
+**Step 1: Open Agent Builder**
+
+Open Microsoft 365 Copilot and choose **New agent**.
+
+You can create an agent in two ways:
+
+- Describe: create the agent using plain language
+- Configure: enter the name, description, and instructions manually
+
+**Step 2: Define a simple purpose**
+
+Create an agent for one specific task. Keep the scope narrow. For example, your agent might be designed to:
+
+- explain concepts from this course in plain language
+- help generate study questions for a weekly reading
+- summarize a document for LIS or ICT students
+- suggest keywords for a research topic
+
+**Step 3: Add the basic components**
+
+Give your agent:
+
+- a short name
+- a brief description
+- a few clear instructions
+
+Try to make the instructions specific. For example, tell the agent what kind of task it should perform, what audience it should assume, and what kind of answer it should produce.
+
+**Step 4: Test the agent**
+
+Use the test pane to try several prompts.
+
+Consider the following questions:
+
+- Does the agent stay within its intended role?
+- Do the instructions affect the style or structure of the response?
+- What happens if the prompt falls outside the agent's intended purpose?
+
+**Step 5: Revise and reflect**
+
+Revise the description or instructions and test the agent again.
+
+:::
+
+### Further information
+
+- [Google: What is agentic AI?](https://cloud.google.com/discover/what-is-agentic-ai)
+- Explaining Agentic AI: The Good, the Bad & the Ugly
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+    <iframe
+        src="https://www.youtube-nocookie.com/embed/Gvt4TwGpqOs"
+        title="Explaining Agentic AI: The Good, the Bad & the Ugly"
+        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
+- [CNBC: AI fears pummel software stocks: Is it ‘illogical’ panic or a SaaS apocalypse?](https://www.cnbc.com/2026/02/06/ai-anthropic-tools-saas-software-stocks-selloff.html)
+- [Five Things You Should Not Do With OpenClaw](https://www.forbes.com/sites/johnwerner/2026/03/05/five-things-you-should-not-do-with-openclaw/)
