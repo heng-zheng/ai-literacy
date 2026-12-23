@@ -17,3 +17,9 @@ Please submit all graded work via Canvas. Participation requirements and grading
 - [Wharton Generative AI Labs Prompt Library](https://www.notion.so/1b3dc3333315802a9e99cafedb321048?pvs=21)
 - [Prompt Engineering Guide](https://www.promptingguide.ai/). See the [introduction](https://www.promptingguide.ai/introduction) part and the [Prompting Techniques](https://www.promptingguide.ai/techniques) part. 
 - [GeeksforGeeks: Prompt Engineering Best Practices for AI Models](https://www.geeksforgeeks.org/blogs/prompt-engineering-best-practices/)
+- [Anthropic: Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+- [Columbia University: How to talk to AIs: Context Engineering 101](https://etc.cuit.columbia.edu/news/how-to-talk-to-AIs-context-engineering-101)
+- [OpenAI Academy: ChatGPT 101 — Demo 1: Analyze support tickets with ChatGPT](https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/chatgpt-101-webinar-resource-guide-interactive)
+- [IBM Technology: What Is Context Engineering? Why It Matters for AI Agents](https://www.youtube.com/watch?v=Qx0fCqpkBus)
+- [IBM Technology: Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://www.youtube.com/watch?v=BwXremQ-i6I)
+- [Google Cloud Tech: Context engineering explained: What every AI developer should know](https://www.youtube.com/watch?v=BBPQYtR7oUk)

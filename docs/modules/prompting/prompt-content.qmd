@@ -419,6 +419,32 @@ Consider the following questions:
 
 :::
 
+## Context engineering
+
+A clear prompt tells the model what you want it to do. The model may also receive information from earlier messages, instructions set by the application, documents you provide, or results from a search tool. Which of these it receives depends on the application and how it is set up.
+
+As defined by [Anthropic](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents), “Context engineering refers to the set of strategies for curating and maintaining the optimal set of tokens (information) during LLM inference, including all the other information that may land there outside of the prompts.” For example, a library assistant needs instructions on how to handle questions about study rooms. It also needs the current reservation policy to answer a question about how long a group can book a room.
+
+The [context window](../llms/llm-content.qmd#common-terms-in-llms) limits how much information a model can process at one time. For a question about study room reservations, a short passage from the current policy may be more useful than the entire library handbook.
+
+:::{.callout-tip title="Hands-on: Finding where to add source material"}
+
+**Goal:** Find out how an AI tool lets you provide source material and where that material is available for use.
+
+**Step 1: Choose one AI tool**
+
+Open a tool you have access to. Imagine that you want it to answer a question using material you provide.
+
+**Step 2: Find where to add the material**
+
+Look for ways to provide the material, such as pasting text into a message, attaching a file, or adding it as a source in a project or notebook. Use the tool’s help page if the options are unclear.
+
+**Step 3: Check where the material would be available**
+
+Would the tool be able to use the material in the current chat? If the tool supports projects or notebooks, would the material also be available in a new chat there? Note what you can tell from the interface or help page.
+
+:::
+
 ## Prompting helps, but verification is still necessary
 
 Prompting can shape outputs, but it does not remove the limits of large language models.
@@ -637,3 +663,9 @@ After generating the final version, reflect on the following questions:
 - [Prompt Engineering Guide](https://www.promptingguide.ai/). See the [introduction](https://www.promptingguide.ai/introduction) part and the [Prompting Techniques](https://www.promptingguide.ai/techniques) part. 
 - [GeeksforGeeks: Prompt Engineering Best Practices for AI Models](https://www.geeksforgeeks.org/blogs/prompt-engineering-best-practices/)
 - You can try [Microsoft Copilot's Prompt Coach](https://marketplace.microsoft.com/en-us/product/office/WA200007578?tab=Overview) to improve your prompts
+- [Anthropic: Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+- [Columbia University: How to talk to AIs: Context Engineering 101](https://etc.cuit.columbia.edu/news/how-to-talk-to-AIs-context-engineering-101)
+- [OpenAI Academy: ChatGPT 101 — Demo 1: Analyze support tickets with ChatGPT](https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/chatgpt-101-webinar-resource-guide-interactive)
+- [IBM Technology: What Is Context Engineering? Why It Matters for AI Agents](https://www.youtube.com/watch?v=Qx0fCqpkBus)
+- [IBM Technology: Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://www.youtube.com/watch?v=BwXremQ-i6I)
+- [Google Cloud Tech: Context engineering explained: What every AI developer should know](https://www.youtube.com/watch?v=BBPQYtR7oUk)
