@@ -22,6 +22,11 @@ Please submit all graded work via Canvas. Participation requirements and grading
 - [Andreas Stöffelbauer: How Large Language Models work? From zero to ChatGPT](https://medium.com/data-science-at-microsoft/how-large-language-models-work-91c362f5b78f)
 - [MIT Sloan Management Review: How LLMs Work: Top 10 Executive-Level Questions](https://sloanreview.mit.edu/article/how-llms-work/)
 - [Drexel University: Dragons' Guide to GAI](https://drexel.edu/teaching-and-learning/resources/teaching-tech/dragons-guide-to-gai)
+- [Harvard Chan School: How do local and hosted models differ?](https://hsph.harvard.edu/advanced-learning-academy/news/local-vs-hosted-models/)
+- [Harvard Chan School: How do open-source and open-weight models differ?](https://hsph.harvard.edu/advanced-learning-academy/news/open-source-vs-open-weight-models/)
+- [Google: Get started with Gemma — What’s next](https://gemma.ai/get-started/#whats-next)
+- [Microsoft Learn: Choose between cloud-based and local AI models — Route by task complexity](https://learn.microsoft.com/en-us/windows/ai/cloud-ai#route-by-task-complexity)
+- [IBM: Edge AI vs. Cloud AI](https://www.ibm.com/think/topics/edge-vs-cloud-ai)
 - Blog posts about Measuring LLM Performance
     - [Data leakage is a major issue when measuring LLM performance](https://t-redactyl.io/posts/2025-12-29-data-leakage-llm-measurement/)
     - [What LLM benchmarks get wrong about measuring model performance](https://t-redactyl.io/posts/2026-01-19-llm-benchmarks-have-issues-with-validity/)

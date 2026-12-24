@@ -321,6 +321,13 @@ Base your choices on the scenarios and the guide. No model testing is needed.
 
 :::
 
+### Further information
+
+- [Harvard Chan School: How do local and hosted models differ?](https://hsph.harvard.edu/advanced-learning-academy/news/local-vs-hosted-models/)
+- [Harvard Chan School: How do open-source and open-weight models differ?](https://hsph.harvard.edu/advanced-learning-academy/news/open-source-vs-open-weight-models/)
+- [Google: Get started with Gemma — What’s next](https://gemma.ai/get-started/#whats-next)
+- [Microsoft Learn: Choose between cloud-based and local AI models — Route by task complexity](https://learn.microsoft.com/en-us/windows/ai/cloud-ai#route-by-task-complexity)
+
 ## Evaluating LLMs
 
 How do researchers compare different large language models? Two commonly used approaches are benchmarking and human evaluation.
