@@ -4,15 +4,15 @@ sidebar: modules
 
 # Module 8 Content: Agentic AI
 
-## Agentic AI and AI agents
+## How LLMs, Workflows, and Agents Work Together
 
-Most early language models responded to one prompt at a time. More recent systems can also use external tools such as web search, databases, or software for specific tasks.
+A large language model (LLM) can answer a question using information included in its prompt. If a student already has the Saturday reservation rule for Orbit-7 Library, they can paste it into a chat and ask the model how long they can reserve a study room. A workflow or an agent can also use an LLM to handle that same request. Anthropic includes both approaches under the term *agentic systems*.
 
-When a system can use tools to carry out multiple steps toward a goal, it is often described as *agentic AI*. An *AI agent* is a system designed to pursue a goal by planning steps and using tools. Some agentic systems use a single agent, while others coordinate multiple agents.
+- **Workflow.** A workflow follows [“predefined code paths”](https://www.anthropic.com/research/building-effective-agents#:~:text=predefined%20code%20paths). The steps the system follows are arranged in advance. For the Orbit-7 Library question, the workflow could be set up to look up the Saturday reservation rule, pass the relevant passage to the model, and have the model explain how long the student can reserve a room.
 
-For example, an AI agent might search for sources on a topic, organize the results, and draft a short summary. In information work, similar systems may assist with tasks such as literature searching, document analysis, or preparing research notes.
+- **Agent.** In an agent, LLMs can [“dynamically direct their own processes and tool usage”](https://www.anthropic.com/research/building-effective-agents#:~:text=LLMs%20dynamically%20direct%20their%20own%20processes%20and%20tool%20usage). The model can choose a tool based on the request, then use the result to decide whether it has enough information to answer or needs to take another step. For the same library question, the model might first use a search tool to look up the general reservation policy. The policy might refer to separate rules for weekends without giving the Saturday reservation limit. That result gives the model a reason to look up the weekend policy before answering.
 
-Anthropic's [Claude Cowork](https://claude.com/product/cowork) shows how an AI agent may begin to handle tasks that were previously done by separate software tools, while [OpenClaw](https://openclaw.ai/) is an example of an open and self-hosted agent platform. These examples show that agentic AI can appear in both commercial and open systems.
+For a research question such as how public libraries teach AI literacy, [Gemini Deep Research](https://support.google.com/gemini/answer/15719111?hl=en) proposes a plan the user can edit before it searches for sources and prepares a report. [Researcher in Microsoft 365 Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot) may ask a follow-up question, then gather and analyze sources for a report with citations.
 
 At the same time, agentic systems can introduce additional risks. If they are connected to files, messages, or external tools, they may expose sensitive information or take unintended actions if they are not carefully configured and monitored.
 
