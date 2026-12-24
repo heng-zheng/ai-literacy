@@ -118,6 +118,8 @@ website:
               contents:
                 - text: "Content"
                   href: modules/agentic-ai/agentic-content.qmd
+                - text: "Discussion"
+                  href: modules/agentic-ai/agentic-discussion.qmd
                 - text: "Readings"
                   href: modules/agentic-ai/agentic-readings.qmd
             - section: "Module 9: AI Policy and Governance"

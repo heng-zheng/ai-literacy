@@ -1,0 +1,27 @@
+---
+sidebar: modules
+---
+
+# Discussion: When Would You Use an AI Agent?
+
+**Please submit all graded work via Canvas. Participation requirements and grading details are provided in Canvas.**
+
+Imagine two tasks from library or information work, ICT support, your studies, or another setting you know. Choose one task that would benefit from an AI agent and one that you could complete with a direct prompt to a large language model (LLM).
+
+**Step 1: Describe a task suited to an agent**
+
+Imagine a task for which you would choose an AI agent. Briefly describe the task and explain why using an agent would be helpful.
+
+What might change as the task unfolds that would make an agent useful?
+
+**Step 2: Describe a task suited to a direct prompt**
+
+Imagine a different task for which you would use a direct prompt. Briefly describe the task and explain why a direct prompt would be enough.
+
+Why would a single prompt be enough to get the result you need?
+
+You may try either approach if you are curious about how it works. Testing is optional, and you can write your post entirely from the scenarios you imagine.
+
+**Expected outcome**
+
+Your post should explain why an agent fits one task and why a direct prompt is sufficient for the other. Use a specific detail from each scenario to support your choice.
