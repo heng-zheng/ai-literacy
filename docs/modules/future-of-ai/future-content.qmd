@@ -61,6 +61,8 @@ In a separate essay, [Fei-Fei Li](https://drfeifei.substack.com/p/could-you-pate
 
 AI systems require physical infrastructure. They depend on data centers, computing hardware, electricity, cooling, and networked services. For this reason, AI is not only a digital software. It also has material and environmental costs.
 
+[Epoch AI’s AI Data Centers Map](https://epoch.ai/data/ai-data-centers/map) shows where AI data centers are located and lets you explore their operators, computing capacity, and construction status.
+
 These costs are not limited to building a model. Running AI systems at scale also consumes resources. A tool may feel quick and convenient to an individual user while still relying on large amounts of energy in the background.
 
 For an example of how these costs are estimated, see [OpenAI’s report on electricity and water use for a sample of ChatGPT and Codex requests](https://openai.com/index/how-much-water-and-electricity-does-ai-use/).
@@ -95,6 +97,7 @@ Can AI Help Solve the Climate Crisis? | Sims Witherspoon | TED"
 
 - [Pew Research: What we know about energy use at U.S. data centers amid the AI boom](https://www.pewresearch.org/short-reads/2025/10/24/what-we-know-about-energy-use-at-us-data-centers-amid-the-ai-boom/)
 - [OpenAI: How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
+- [Epoch AI: AI Data Centers Map](https://epoch.ai/data/ai-data-centers/map)
 
 ## AI and labor
 

@@ -27,6 +27,10 @@ Please submit all graded work via Canvas. Participation requirements and grading
 - [Google: Get started with Gemma — What’s next](https://gemma.ai/get-started/#whats-next)
 - [Microsoft Learn: Choose between cloud-based and local AI models — Route by task complexity](https://learn.microsoft.com/en-us/windows/ai/cloud-ai#route-by-task-complexity)
 - [IBM: Edge AI vs. Cloud AI](https://www.ibm.com/think/topics/edge-vs-cloud-ai)
+- [Artificial Analysis: LLM Leaderboard](https://artificialanalysis.ai/leaderboards/models)
+- [Artificial Analysis: Intelligence Index vs. Cost per Task](https://artificialanalysis.ai/models#price-cost)
+- [Epoch AI: Epoch Capabilities Index](https://epoch.ai/eci?tab=leaderboard)
+- [Vals AI: Vals Index](https://www.vals.ai/benchmarks/vals_index)
 - Blog posts about Measuring LLM Performance
     - [Data leakage is a major issue when measuring LLM performance](https://t-redactyl.io/posts/2025-12-29-data-leakage-llm-measurement/)
     - [What LLM benchmarks get wrong about measuring model performance](https://t-redactyl.io/posts/2026-01-19-llm-benchmarks-have-issues-with-validity/)

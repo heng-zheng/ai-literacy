@@ -41,6 +41,7 @@ Can AI Help Solve the Climate Crisis? | Sims Witherspoon | TED"
 
 - [Pew Research: What we know about energy use at U.S. data centers amid the AI boom](https://www.pewresearch.org/short-reads/2025/10/24/what-we-know-about-energy-use-at-us-data-centers-amid-the-ai-boom/)
 - [OpenAI: How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
+- [Epoch AI: AI Data Centers Map](https://epoch.ai/data/ai-data-centers/map)
 
 - [AI deskilling is a structural problem](https://doi.org/10.1007/s00146-025-02686-z)
 - [The AI Deskilling Paradox](https://cacm.acm.org/news/the-ai-deskilling-paradox/)

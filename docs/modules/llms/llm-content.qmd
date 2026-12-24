@@ -346,6 +346,10 @@ Another concern is that some benchmark questions may appear in the training data
 
 Common benchmarks used to evaluate large language models include [MMLU](https://doi.org/10.48550/arXiv.2009.03300) (which tests knowledge across academic subjects), [GSM8K](https://doi.org/10.48550/arXiv.2110.14168) (which evaluates mathematical reasoning), and [HellaSwag](https://doi.org/10.48550/arXiv.1905.07830) (which measures commonsense reasoning).
 
+The [Artificial Analysis LLM Leaderboard](https://artificialanalysis.ai/leaderboards/models) compares models on capability, speed, and cost, and its [Intelligence Index vs. Cost per Task chart](https://artificialanalysis.ai/models#price-cost) shows how benchmark scores and costs compare. If a lower-cost model already gives you the quality you need for a task, it may be the better choice.
+
+The [Epoch Capabilities Index](https://epoch.ai/eci?tab=leaderboard) combines results from multiple benchmarks into an overall capability score, and the [Vals Index](https://www.vals.ai/benchmarks/vals_index) combines results from finance, coding, legal, and tax tasks. For a closer look at specific tasks, see Artificial Analysis’s indexes for [finance and accounting](https://artificialanalysis.ai/indexes/finance-and-accounting/) and [law](https://artificialanalysis.ai/indexes/legal), or Vals AI’s evaluations of [legal research](https://www.vals.ai/benchmarks/legal_research) and [web search tools](https://www.vals.ai/benchmarks/web_search).
+
 ### Human evaluation: LM Arena
 
 Another approach is human evaluation. One widely known example is LM Arena. In LM Arena, users are shown responses from two anonymous models and are asked to choose the better answer.
@@ -388,6 +392,10 @@ This activity illustrates how large-scale human voting can be used to evaluate a
 
 ### Further information
 
+- [Artificial Analysis: LLM Leaderboard](https://artificialanalysis.ai/leaderboards/models)
+- [Artificial Analysis: Intelligence Index vs. Cost per Task](https://artificialanalysis.ai/models#price-cost)
+- [Epoch AI: Epoch Capabilities Index](https://epoch.ai/eci?tab=leaderboard)
+- [Vals AI: Vals Index](https://www.vals.ai/benchmarks/vals_index)
 - Blog posts about Measuring LLM Performance
     - [Data leakage is a major issue when measuring LLM performance](https://t-redactyl.io/posts/2025-12-29-data-leakage-llm-measurement/)
     - [What LLM benchmarks get wrong about measuring model performance](https://t-redactyl.io/posts/2026-01-19-llm-benchmarks-have-issues-with-validity/)
