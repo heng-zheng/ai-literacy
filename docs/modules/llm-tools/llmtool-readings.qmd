@@ -12,6 +12,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 ## Suggested Materials
 
+- [Claude Academy: Claude 101](https://academy.claude.com/courses/claude-101)
 - [Superagency in the workplace: Empowering people to unlock AI’s full potential](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work)
 - [UK ADVANCE](https://advance.uky.edu/)
     - [Clinical Guidelines](https://advance.uky.edu/clinical-guidelines)

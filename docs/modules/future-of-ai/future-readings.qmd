@@ -49,3 +49,5 @@ Can AI Help Solve the Climate Crisis? | Sims Witherspoon | TED"
 - [Harvard Business School: Displacement or Complementarity? The Labor Market Impact of Generative AI](https://www.hbs.edu/faculty/Pages/download.aspx?name=25-039.pdf)
 - [National Bureau of Economic Research: Artificial Intelligence and the Labor Market](http://doi.org/10.3386/w33509)
 - [Anthropic: Labor market impacts of AI: A new measure and early evidence](https://www.anthropic.com/research/labor-market-impacts)
+- Zoë B. Cullen, Danielle Li, and Shengwu Li, [*Labor as Capital: AI and the Ownership of Expertise*](https://www.hbs.edu/ris/Publication%20Files/26-063_6b332c34-be84-4af4-9d29-1107d22419e9.pdf)
+- [Stanford SALT Lab: Future of Work with AI Agents](https://futureofwork.saltlab.stanford.edu/)

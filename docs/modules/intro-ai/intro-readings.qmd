@@ -18,5 +18,6 @@ Please submit all graded work via Canvas. Participation requirements and grading
     - [*Evolving technology: Using AI on the job*](https://www.webjunction.org/news/webjunction/using-ai-on-the-job.html)
     - [*How public libraries are teaching AI and digital literacy skills*](https://www.webjunction.org/news/webjunction/ai-programming-for-patrons.html)
     - [*What's on the horizon for AI and public libraries?*](https://www.webjunction.org/news/webjunction/public-libraries-ai-future.html)
+- Heather Ford et al., [*Hacking AI Chatbots for Critical AI Literacy in the Library*](https://doi.org/10.1080/24750158.2026.2614000)
 - Stanford Encyclopedia of Philosophy, [*Artificial Intelligence*](https://plato.stanford.edu/entries/artificial-intelligence/). (Advanced background reading includes dense, philosophical terminology. Read for general context only. Understand what you can, and do not worry about mastering all details.)
 - Wikipedia, [*Artificial Intelligence*](https://en.wikipedia.org/wiki/Artificial_intelligence) (for background and terminology)

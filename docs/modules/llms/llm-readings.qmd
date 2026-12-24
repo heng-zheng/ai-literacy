@@ -108,6 +108,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 - [Anthropic Wins on Fair Use for Training its LLMs; Loses on Building a “Central Library” of Pirated Books](https://www.authorsalliance.org/2025/06/24/anthropic-wins-on-fair-use-for-training-its-llms-loses-on-building-a-central-library-of-pirated-books/)
 - [Authors Guild on AI](https://authorsguild.org/advocacy/artificial-intelligence/)
+- [Congressional Research Service: Generative Artificial Intelligence and Copyright Law](https://www.everycrsreport.com/files/2026-12-17_LSB10922_597f17fd5cab65d01e9b3a5d174958409341947a.html)
 
 - [Uncovering inequalities in new knowledge learning by large language models across different languages](https://doi.org/10.1073/pnas.2514626122)
 - [Nearly all Seoul students use generative AI](https://www.koreaherald.com/article/10652914)

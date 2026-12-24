@@ -36,6 +36,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 - [Anthropic — Building effective agents](https://www.anthropic.com/research/building-effective-agents)
 - [OpenAI — Building agents: Function calling vs built-in tools](https://developers.openai.com/tracks/building-agents#function-calling-vs-built-in-tools)
+- [OpenAI — The Hugging Face incident and the road ahead](https://openai.com/index/hugging-face-incident-and-the-road-ahead/) (incident report on internal model evaluations)
 - [Model Context Protocol — What is the Model Context Protocol (MCP)?](https://modelcontextprotocol.io/docs/getting-started/intro)
 
 ### Other Videos and Articles
