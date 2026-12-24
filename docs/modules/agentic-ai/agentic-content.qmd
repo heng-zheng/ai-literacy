@@ -26,6 +26,22 @@ The **harness** is the software that runs the agent. As Microsoft explains in it
 
 Suppose the student also wants to know which rooms are free. The library could connect its booking system to the agent through the **Model Context Protocol (MCP)**, an [“open-source standard for connecting AI applications to external systems”](https://modelcontextprotocol.io/docs/getting-started/intro). The agent can use MCP to find out which tools the library makes available and call the one that checks room availability. It sends the date through the MCP connection and gets back a list of open time slots. To make a reservation through that same connection, the agent would need access to a tool with permission to create a booking.
 
+## Designing and Testing an Agent
+
+Defining an agent’s [purpose and scope](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/2-define-purpose-scope?pivots=text#describe-the-agents-job) means identifying who it serves, which tasks it should handle, and which requests it should decline or redirect. At Orbit-7 Library, the agent could explain study room reservation rules and direct students to the booking page. Its instructions would describe how to respond when a request is unclear or the policy leaves a question unanswered. Its knowledge sources would provide the rules and notices it can consult.
+
+A quick test conversation can help the designer spot a problem and see what might need to change. For a more systematic check, the designer can define a set of cases, specify what should happen in each one, and run the same cases again after a change. A case can be a single question or a conversation in which the agent needs to use what the student said earlier.
+
+Copilot Studio provides four places to put these design and testing choices into practice.
+
+- **Instructions.** The agent’s instructions describe its role and [“how the agent should approach requests and use context”](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/3-write-effective-instructions#include-the-main-instruction-elements). For the library agent, that means asking which weekend the student means when the date is unclear and directing the student to library staff when the available sources do not confirm a rule.
+
+- **Knowledge.** The library could add its current reservation policy and holiday notices as [knowledge sources](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/4-add-basic-knowledge). When a student asks about a holiday reservation, the system can retrieve a relevant passage from those sources and give it to the model as context for its reply. This is an example of [**retrieval-augmented generation (RAG)**](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/retrieval-augmented-generation#how-rag-works-in-copilot-studio). The passage the system retrieves can shape the answer, so it matters whether the library’s sources are current and whether they cover the date in question.
+
+- **Preview.** In [**Preview**](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/6-preview-refine-agent), the designer can try a request in an interactive chat and inspect what the agent does. If the agent applies the regular Saturday limit to a holiday weekend, the designer can check which source it used, make a focused change to the instructions or source material, and try the same conversation again.
+
+- **Evaluate.** In [**Evaluate**](https://learn.microsoft.com/en-us/training/modules/evaluate-publish-manage-agents-copilot-studio/2-plan-run-agent-evaluations), the designer can run and rerun a saved set of test conversations. For the library agent, the set might include a regular Saturday question, a holiday follow-up with no date, and a request to make a booking. The expected behaviors would be to explain the rule, ask for a date, and direct the student to the booking page, respectively. Copilot Studio’s *General quality* assessment considers qualities such as relevance and completeness. The designer can review the actual replies against the expected behaviors for these specific cases.
+
 :::{.callout-tip title="Hands-on: Trying an AI Agent with Microsoft Copilot"}
 
 
