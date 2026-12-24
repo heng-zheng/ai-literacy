@@ -1,0 +1,41 @@
+---
+sidebar: modules
+---
+
+# Readings
+
+## Suggested Materials
+
+### Microsoft
+
+- [Harnesses in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview)
+- [Understand orchestration patterns — Copilot harness reasoning loop](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/understand-harnesses#copilot-harness-reasoning-loop)
+- [Define an agent’s purpose and scope](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/2-define-purpose-scope?pivots=text#describe-the-agents-job)
+- [Write effective agent instructions](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/3-write-effective-instructions#include-the-main-instruction-elements)
+- [Add file and website knowledge](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/4-add-basic-knowledge)
+- [Enhance AI responses with Retrieval Augmented Generation](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/retrieval-augmented-generation#how-rag-works-in-copilot-studio)
+- [Preview and refine an agent](https://learn.microsoft.com/en-us/training/modules/create-instruction-driven-agents-copilot-studio/6-preview-refine-agent)
+- [Plan and run agent evaluations](https://learn.microsoft.com/en-us/training/modules/evaluate-publish-manage-agents-copilot-studio/2-plan-run-agent-evaluations)
+- [Get started with Researcher in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot)
+- [Agents built by Microsoft](https://support.microsoft.com/en-us/microsoft-365-copilot/agents-built-by-microsoft)
+- [Study and Learn Agent overview](https://support.microsoft.com/en-us/education/copilot/study-learn-agent)
+
+### Google
+
+- [Google Cloud — What is agentic AI?](https://cloud.google.com/discover/what-is-agentic-ai)
+- [Google Cloud Tech — Agentic AI: Workflows vs. agents](https://www.youtube.com/watch?v=Qd6anWv0mv0) (video)
+- [Gemini Apps Help — Use Deep Research in Gemini Apps](https://support.google.com/gemini/answer/15719111?hl=en)
+
+### Anthropic, OpenAI, and the Model Context Protocol
+
+- [Anthropic — Building effective agents](https://www.anthropic.com/research/building-effective-agents)
+- [OpenAI — Building agents: Function calling vs built-in tools](https://developers.openai.com/tracks/building-agents#function-calling-vs-built-in-tools)
+- [Model Context Protocol — What is the Model Context Protocol (MCP)?](https://modelcontextprotocol.io/docs/getting-started/intro)
+
+### Other Videos and Articles
+
+- [Jeff Su — AI Agents, Clearly Explained](https://www.youtube.com/watch?v=FwOTs4UxQS4) (video)
+- [IBM Technology — Generative vs Agentic AI: Shaping the Future of AI Collaboration](https://www.youtube.com/watch?v=EDb37y_MhRw) (video)
+- [Explaining Agentic AI: The Good, the Bad & the Ugly](https://www.youtube.com/watch?v=Gvt4TwGpqOs) (video)
+- [CNBC — AI fears pummel software stocks: Is it ‘illogical’ panic or a SaaS apocalypse?](https://www.cnbc.com/2026/02/06/ai-anthropic-tools-saas-software-stocks-selloff.html)
+- [Forbes — Five Things You Should Not Do With OpenClaw](https://www.forbes.com/sites/johnwerner/2026/03/05/five-things-you-should-not-do-with-openclaw/)

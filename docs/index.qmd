@@ -68,7 +68,8 @@ Materials on this site may be revised or expanded as the course progresses.
 
 **Module 8: Agentic AI**  
 <div style="margin-left: 1.5rem;">
-[Content](modules/agentic-ai/agentic-content.qmd)
+[Content](modules/agentic-ai/agentic-content.qmd) ·
+[Readings](modules/agentic-ai/agentic-readings.qmd)
 </div>
 
 **Module 9: AI Policy and Governance**  
