@@ -14,10 +14,9 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 ## Suggested Materials
 
-- Martin Frické, [*Artificial Intelligence: Foundations of Computational Agents*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), Chapter 11
+- Martin Frické, [*Artificial Intelligence: Foundations of Computational Agents*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), Chapters 11, 14, and 15
 - [AI’s Role in Preserving Digital Archives](https://www.historica.org/blog/ais-role-in-preserving-digital-archives)
 - [Are Users of Digital Archives Ready for the AI Era? Obstacles to the Application of Computational Research Methods and New Opportunities](https://doi.org/10.1145/3631125)
-- Martin Frické, [*Artificial Intelligence: Foundations of Computational Agents*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), Chapter 14 & Chapter 15
 - [Combining AI tools with human validation to enrich cultural heritage metadata](https://pro.europeana.eu/post/combining-ai-tools-with-human-validation-to-enrich-cultural-heritage-metadata)
 - [Inventory of NARA Artificial Intelligence (AI) Use Cases](https://www.archives.gov/ai)
 - [OCLC cataloging with AI](https://www.oclc.org/en/connexion.html#catalog-with-ai). Watch the [presentation in the final session](https://www.oclc.org/go/en/events/cataloging-community-meeting/june-2025.html#final-session) (starting from 3:48 to 10:10) and review the [slides](https://www.oclc.org/content/dam/oclc/cataloging-subscription/cataloging-events/OCCM-2025-06-final-session.pdf#page=7.00)

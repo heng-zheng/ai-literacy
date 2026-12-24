@@ -322,7 +322,7 @@ For example:
 <div class="figure-row">
 <figure class="course-figure">
     <img class="course-figure-img full-img"
-        src="../assets/images/perplexity-vs-google-20260322.png"
+        src="../../assets/images/perplexity-vs-google-20260322.png"
         alt="Perplexity search vs Traditional Google search">
     <figcaption>
     <em>Perplexity search vs Traditional Google search</em>

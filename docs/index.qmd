@@ -20,7 +20,7 @@ Materials on this site may be revised or expanded as the course progresses.
 [Readings](modules/intro-ai/intro-readings.qmd)
 </div>
 
-**Module 2: AI for Search, Discovery, Recommendation, and Knowledge Systems**  
+**Module 2: AI for Search, Discovery, Recommendation, Knowledge Management, and Information Systems**  
 <div style="margin-left: 1.5rem;">
 [Content](modules/search-discovery/search-content.qmd) ·
 [Discussion](modules/knowledge-systems/knowledge-discussion.qmd) ·

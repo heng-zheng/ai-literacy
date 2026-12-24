@@ -64,7 +64,7 @@ website:
                   href: modules/intro-ai/intro-discussion.qmd
                 - text: "Readings"
                   href: modules/intro-ai/intro-readings.qmd
-            - section: "Module 2: Search, Discovery, and Knowledge Systems"
+            - section: "Module 2: Search, Discovery, Recommendation, Knowledge Management, and Information Systems"
               contents:
                 - text: "Content"
                   href: modules/search-discovery/search-content.qmd

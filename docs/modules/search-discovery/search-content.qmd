@@ -4,7 +4,7 @@ aliases:
   - /modules/knowledge-systems/knowledge-content.html
 ---
 
-# AI for Search, Discovery, Recommendation, and Knowledge Systems
+# AI for Search, Discovery, Recommendation, Knowledge Management, and Information Systems
 
 ## AI for Search, Discovery, and Recommendation
 

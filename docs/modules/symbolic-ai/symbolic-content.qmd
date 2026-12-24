@@ -587,6 +587,7 @@ This allows systems to analyze consistency, detect conflicts, and evaluate which
 
 One influential framework for analyzing arguments is the Toulmin model, proposed by philosopher [Stephen Toulmin](https://en.wikipedia.org/wiki/Stephen_Toulmin).
 
+```{=html}
 <div class="figure-row">
 
   <figure class="course-figure">
@@ -605,6 +606,7 @@ One influential framework for analyzing arguments is the Toulmin model, proposed
   </figure>
 
 </div>
+```
 
 The model breaks an argument into several components:
 
