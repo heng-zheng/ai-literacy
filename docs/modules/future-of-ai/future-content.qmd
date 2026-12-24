@@ -63,6 +63,8 @@ AI systems require physical infrastructure. They depend on data centers, computi
 
 These costs are not limited to building a model. Running AI systems at scale also consumes resources. A tool may feel quick and convenient to an individual user while still relying on large amounts of energy in the background.
 
+For an example of how these costs are estimated, see [OpenAI’s report on electricity and water use for a sample of ChatGPT and Codex requests](https://openai.com/index/how-much-water-and-electricity-does-ai-use/).
+
 At the same time, views on this issue are not one-sided. Some people are concerned that AI systems consume too much energy and place additional strain on existing infrastructure. Others argue that AI may help address energy challenges by improving efficiency, optimizing resource use, or supporting research in areas such as energy systems and climate modeling.
 
 **Further information**
@@ -92,6 +94,7 @@ Can AI Help Solve the Climate Crisis? | Sims Witherspoon | TED"
 </div>
 
 - [Pew Research: What we know about energy use at U.S. data centers amid the AI boom](https://www.pewresearch.org/short-reads/2025/10/24/what-we-know-about-energy-use-at-us-data-centers-amid-the-ai-boom/)
+- [OpenAI: How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
 
 ## AI and labor
 
