@@ -298,6 +298,29 @@ How can you get a model to run on your own computer? An **open-weight model** [â
 
 For the library event notices in the opening example, a usable result might simply list every date, time, and location correctly. Once you know what a usable result looks like, you can [choose the lightest option that meets that standard](https://developers.openai.com/api/docs/guides/model-selection).
 
+:::{.callout-tip title="Hands-on: Choosing a Model for a Task"}
+
+**Goal:** Decide when to use a local or cloud-based model and explain what makes a particular cloud model a good fit for a task.
+
+**Step 1: Decide where to run the model**
+
+Think of two tasks from your coursework, work, or everyday life where an AI model could help. Here are two examples to get you started.
+
+- You are working offline. You need to pull dates, times, and locations from short library event notices saved on your laptop.
+- You need to compare several long, publicly available library policies and explain where their exceptions differ. Your laptop can handle short texts, but the model it can run cannot read all the policies together.
+
+For each of your tasks, would you use a local or cloud-based model?
+
+**Step 2: Choose a cloud model**
+
+Now imagine that a cloud service is available and that the materials for both of your tasks can be used with it. Use [OpenAIâ€™s model selection guide](https://developers.openai.com/api/docs/guides/model-selection) to choose a specific cloud model for each task.
+
+Explain what makes each model a good fit. Consider what a usable result would look like for each task and how much speed or cost would matter.
+
+Base your choices on the scenarios and the guide. No model testing is needed.
+
+:::
+
 ## Evaluating LLMs
 
 How do researchers compare different large language models? Two commonly used approaches are benchmarking and human evaluation.
