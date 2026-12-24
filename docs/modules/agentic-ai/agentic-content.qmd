@@ -42,108 +42,21 @@ Copilot Studio provides four places to put these design and testing choices into
 
 - **Evaluate.** In [**Evaluate**](https://learn.microsoft.com/en-us/training/modules/evaluate-publish-manage-agents-copilot-studio/2-plan-run-agent-evaluations), the designer can run and rerun a saved set of test conversations. For the library agent, the set might include a regular Saturday question, a holiday follow-up with no date, and a request to make a booking. The expected behaviors would be to explain the rule, ask for a date, and direct the student to the booking page, respectively. Copilot Studio’s *General quality* assessment considers qualities such as relevance and completeness. The designer can review the actual replies against the expected behaviors for these specific cases.
 
-:::{.callout-tip title="Hands-on: Trying an AI Agent with Microsoft Copilot"}
+:::{.callout-tip title="Hands-on: Trying a Microsoft-built agent"}
 
+**Goal:** Try a Microsoft-built agent and see how it handles a request that fits its purpose.
 
-**Goal:** Experience how an AI agent can complete a multi-step task.
+**Step 1: Open Microsoft 365 Copilot**
 
-In this activity you will try a research task using Microsoft Copilot.
+Sign in to [Microsoft 365 Copilot](https://m365.cloud.microsoft) with your University of Kentucky account.
 
-**Step 1: Access Copilot**
+**Step 2: Choose an agent**
 
-Visit: [Microsoft 365 Copilot](https://m365.cloud.microsoft)
+Browse [Microsoft’s list of built-in agents](https://support.microsoft.com/en-us/microsoft-365-copilot/agents-built-by-microsoft). In Copilot, open **Agents** and choose one that is available to you. If you don’t see it in the sidebar, look under **All agents**. You can also choose [Study and Learn](https://support.microsoft.com/en-us/education/copilot/study-learn-agent) if it appears in your account.
 
-Sign in using your University of Kentucky account.
+**Step 3: Try one request**
 
-If you do not currently have access to the paid version of Copilot, the university provides licenses for students. You may request access [here](https://uky.service-now.com/techhelp?id=kb_article&sysparm_article=KB0015604).
-
-**Step 2: Try the Researcher agent**
-
-In Copilot, choose the **Researcher** option.
-
-Select **Topic report** and enter a research topic.
-
-For example:
-
-- Agentic AI in libraries
-- AI use in digital archives
-- AI tools for academic research
-
-Ask the agent to generate a report.
-
-**Step 3: Observe the agent's behavior**
-
-As the system generates the report, consider the following questions:
-
-- Does the system gather information from multiple sources?
-- Does it organize the information into sections?
-- Does it cite sources or reference materials?
-- Does it show intermediate steps, such as planning, searching, or checking citations?
-- Do those visible steps help you understand how the report is being produced?
-- Do any of the steps seem confusing, unnecessary, or misleading?
-
-**Step 4: Reflect on the results**
-
-After reading the report, consider:
-
-- Does the report appear accurate and well organized?
-- What parts of the report would you verify before using it in research?
-- How is this different from asking a chatbot a single question?
-
-This activity illustrates how agent-based systems can perform multi-step tasks such as gathering information, organizing sources, and producing structured reports.
-
-:::
-
-:::{.callout-tip title="Hands-on: Creating your own agent in Microsoft Copilot"}
-
-
-**Goal:** Build a simple agent and observe how its description and instructions shape its behavior.
-
-In this activity, you will create a small agent in Microsoft Copilot and test how it responds.
-
-You may check [Microsoft's guide to Agent Builder](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents) if needed. 
-
-**Step 1: Open Agent Builder**
-
-Open Microsoft 365 Copilot and choose **New agent**.
-
-You can create an agent in two ways:
-
-- Describe: create the agent using plain language
-- Configure: enter the name, description, and instructions manually
-
-**Step 2: Define a simple purpose**
-
-Create an agent for one specific task. Keep the scope narrow. For example, your agent might be designed to:
-
-- explain concepts from this course in plain language
-- help generate study questions for a weekly reading
-- summarize a document for LIS or ICT students
-- suggest keywords for a research topic
-
-**Step 3: Add the basic components**
-
-Give your agent:
-
-- a short name
-- a brief description
-- a few clear instructions
-
-Try to make the instructions specific. For example, tell the agent what kind of task it should perform, what audience it should assume, and what kind of answer it should produce.
-
-**Step 4: Test the agent**
-
-Use the test pane to try several prompts.
-
-Consider the following questions:
-
-- Does the agent stay within its intended role?
-- Do the instructions affect the style or structure of the response?
-- What happens if the prompt falls outside the agent's intended purpose?
-
-**Step 5: Revise and reflect**
-
-Revise the description or instructions and test the agent again.
+Use a suggested prompt or write your own. For example, ask **Researcher** to find examples of how public libraries teach AI literacy, or ask **Study and Learn** to quiz you on a topic you want to review.
 
 :::
 
