@@ -2,7 +2,7 @@
 sidebar: modules
 ---
 
-# Module 9 Content: AI Policy and Governance
+# Content: AI Policy and Governance
 
 AI systems introduce risks that individual users cannot manage alone. Governance addresses these issues through rules, institutional practices, and shared standards.
 

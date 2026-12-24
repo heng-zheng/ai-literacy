@@ -20,21 +20,21 @@ website:
           - text: "Module 2"
             href: modules/search-discovery/search-content.qmd
           - text: "Module 3"
-            href: modules/knowledge-systems/knowledge-content.qmd
-          - text: "Module 4"
             href: modules/ai-society/society-content.qmd
+          - text: "Module 4"
+            href: modules/ai-concepts/concepts-content.qmd
           - text: "Module 5"
             href: modules/llms/llm-content.qmd
           - text: "Module 6"
-            href: modules/prompting/prompt-content.qmd
+            href: modules/llms/llm-part-2-content.qmd
           - text: "Module 7"
-            href: modules/llm-tools/llmtool-content.qmd
+            href: modules/prompting/prompt-content.qmd
           - text: "Module 8"
-            href: modules/agentic-ai/agentic-content.qmd
+            href: modules/llm-tools/llmtool-content.qmd
           - text: "Module 9"
-            href: modules/ai-governance/governance-content.qmd
+            href: modules/agentic-ai/agentic-content.qmd
           - text: "Module 10"
-            href: modules/ai-concepts/concepts-content.qmd
+            href: modules/ai-governance/governance-content.qmd
           - text: "Module 11"
             href: modules/symbolic-ai/symbolic-content.qmd
           - text: "Module 12"
@@ -64,23 +64,15 @@ website:
                   href: modules/intro-ai/intro-discussion.qmd
                 - text: "Readings"
                   href: modules/intro-ai/intro-readings.qmd
-            - section: "Module 2: Search and Discovery"
+            - section: "Module 2: Search, Discovery, and Knowledge Systems"
               contents:
                 - text: "Content"
                   href: modules/search-discovery/search-content.qmd
                 - text: "Discussion"
-                  href: modules/search-discovery/search-discussion.qmd
-                - text: "Readings"
-                  href: modules/search-discovery/search-readings.qmd
-            - section: "Module 3: Knowledge Systems"
-              contents:
-                - text: "Content"
-                  href: modules/knowledge-systems/knowledge-content.qmd
-                - text: "Discussion"
                   href: modules/knowledge-systems/knowledge-discussion.qmd
                 - text: "Readings"
-                  href: modules/knowledge-systems/knowledge-readings.qmd
-            - section: "Module 4: AI and Society"
+                  href: modules/search-discovery/search-readings.qmd
+            - section: "Module 3: AI and Society"
               contents:
                 - text: "Content"
                   href: modules/ai-society/society-content.qmd
@@ -88,17 +80,33 @@ website:
                   href: modules/ai-society/society-discussion.qmd
                 - text: "Readings"
                   href: modules/ai-society/society-readings.qmd
+            - section: "Module 4: AI Concepts"
+              contents:
+                - text: "Content"
+                  href: modules/ai-concepts/concepts-content.qmd
+                - text: "Discussion"
+                  href: modules/ai-concepts/concepts-discussion.qmd
+                - text: "Readings"
+                  href: modules/ai-concepts/concepts-readings.qmd
         - section: "Part 2: Generative AI and Large Language Models"
           contents:
-            - section: "Module 5: Large Language Models"
+            - section: "Module 5: Introduction to LLMs, Part 1"
               contents:
                 - text: "Content"
                   href: modules/llms/llm-content.qmd
                 - text: "Discussion"
-                  href: modules/llms/llm-discussion.qmd
+                  href: modules/llms/llm-model-selection-discussion.qmd
                 - text: "Readings"
                   href: modules/llms/llm-readings.qmd
-            - section: "Module 6: Prompting and Context"
+            - section: "Module 6: Introduction to LLMs, Part 2"
+              contents:
+                - text: "Content"
+                  href: modules/llms/llm-part-2-content.qmd
+                - text: "Discussion"
+                  href: modules/llms/llm-discussion.qmd
+                - text: "Readings"
+                  href: modules/llms/llm-part-2-readings.qmd
+            - section: "Module 7: Prompting and Context"
               contents:
                 - text: "Content"
                   href: modules/prompting/prompt-content.qmd
@@ -106,7 +114,7 @@ website:
                   href: modules/prompting/prompt-discussion.qmd
                 - text: "Readings"
                   href: modules/prompting/prompt-readings.qmd
-            - section: "Module 7: Generative AI Tools"
+            - section: "Module 8: Generative AI Tools"
               contents:
                 - text: "Content"
                   href: modules/llm-tools/llmtool-content.qmd
@@ -114,7 +122,7 @@ website:
                   href: modules/llm-tools/llmtool-discussion.qmd
                 - text: "Readings"
                   href: modules/llm-tools/llmtool-readings.qmd
-            - section: "Module 8: Agentic AI"
+            - section: "Module 9: Agentic AI"
               contents:
                 - text: "Content"
                   href: modules/agentic-ai/agentic-content.qmd
@@ -122,7 +130,7 @@ website:
                   href: modules/agentic-ai/agentic-discussion.qmd
                 - text: "Readings"
                   href: modules/agentic-ai/agentic-readings.qmd
-            - section: "Module 9: AI Policy and Governance"
+            - section: "Module 10: AI Policy and Governance"
               contents:
                 - text: "Content"
                   href: modules/ai-governance/governance-content.qmd
@@ -132,14 +140,6 @@ website:
                   href: modules/ai-governance/governance-readings.qmd
         - section: "Part 3: AI Foundations and Final Project"
           contents:
-            - section: "Module 10: AI Concepts"
-              contents:
-                - text: "Content"
-                  href: modules/ai-concepts/concepts-content.qmd
-                - text: "Discussion"
-                  href: modules/ai-concepts/concepts-discussion.qmd
-                - text: "Readings"
-                  href: modules/ai-concepts/concepts-readings.qmd
             - section: "Module 11: Symbolic AI"
               contents:
                 - text: "Content"

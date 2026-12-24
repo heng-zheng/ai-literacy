@@ -1,0 +1,26 @@
+---
+sidebar: modules
+---
+
+# Discussion: Choosing a Model for a Task
+
+**Please submit all graded work via Canvas. Participation requirements and grading details are provided in Canvas.**
+
+**Step 1: Decide where to run the model**
+
+Think of two tasks from your coursework, work, or everyday life where an AI model could help. Here are two examples to get you started.
+
+- You are working offline. You need to pull dates, times, and locations from short library event notices saved on your laptop.
+- You need to compare several long, publicly available library policies and explain where their exceptions differ. Your laptop can handle short texts, but the model it can run cannot read all the policies together.
+
+Briefly describe each of your two tasks. For each one, would you use a local or cloud-based model? Explain what about the task or the situation led you to that choice.
+
+**Step 2: Choose a cloud model if applicable**
+
+For each task you would run in the cloud, use [OpenAI’s model selection guide](https://developers.openai.com/api/docs/guides/model-selection) to choose a specific model. Explain what makes it a good fit. Consider what a usable result would look like and how much speed or cost would matter for that task.
+
+No model testing is required.
+
+**Expected outcome**
+
+Your post should explain where you would run a model for each task and why. For any task you would run in the cloud, name a model and connect your choice to what the task requires.

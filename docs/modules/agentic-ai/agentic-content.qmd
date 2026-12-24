@@ -2,7 +2,7 @@
 sidebar: modules
 ---
 
-# Module 8 Content: Agentic AI
+# Content: Agentic AI
 
 ## How LLMs, Workflows, and Agents Work Together
 
