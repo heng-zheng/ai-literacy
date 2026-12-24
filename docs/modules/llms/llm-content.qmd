@@ -272,6 +272,32 @@ Consider the following questions:
 - [Drexel University: Dragons' Guide to GAI](https://drexel.edu/teaching-and-learning/resources/teaching-tech/dragons-guide-to-gai)
 - [AI Demystified: Introduction to large language models](https://uit.stanford.edu/service/techtraining/ai-demystified/llm)
 
+## Running Models Locally or in the Cloud
+
+Suppose you want to extract the dates, times, and locations from a set of library event notices. You could use a model on your laptop or send the notices to an online service. A **local model** [“runs its calculations on hardware you control”](https://hsph.harvard.edu/advanced-learning-academy/news/local-vs-hosted-models/). A **hosted model** runs on a provider’s hardware and receives your request over a network. If you need to work offline, a local setup can do the job as long as your computer can run a model that handles the notices accurately. A hosted service can give you access to models your laptop cannot run and handle the setup and maintenance for you.
+
+How can you get a model to run on your own computer? An **open-weight model** [“makes its trained numerical settings available for others to obtain and use under specified terms”](https://hsph.harvard.edu/advanced-learning-academy/news/open-source-vs-open-weight-models/). Those settings are the weights we introduced earlier. For example, you could download a version of [Google’s Gemma](https://gemma.ai/get-started/#whats-next) and run it with suitable software and hardware. You could also use a hosted service that offers the same model. Access to the weights gives you a choice about where to run the model.
+
+[Microsoft Learn’s guide to choosing between cloud-based and local AI models](https://learn.microsoft.com/en-us/windows/ai/cloud-ai#route-by-task-complexity) gives the following examples.
+
+> **Favor the local model for tasks such as:**
+>
+> - Short, single-turn classification or intent detection (for example, routing a support message to a category)
+> - Rewriting, summarizing, or reformatting short, well-structured text that fits comfortably within the local model's context window
+> - Extracting structured data (for example, a table or key fields) from a short, clean input
+> - Low-risk conversational responses where users can easily verify or correct the answer
+> - Any scenario where the task must work offline, or where keeping data on the device is a requirement, not just a preference
+>
+> **Favor a cloud-based model for tasks such as:**
+>
+> - Multi-step reasoning, planning, or tasks that chain several tool calls together
+> - Long-document or multi-turn scenarios that exceed the local model's context window
+> - Tasks that require broad general knowledge outside the local model's capabilities, or up-to-date information from a cloud service that provides retrieval or another current data source
+> - Scenarios with a high accuracy bar, where you need the strongest available model and can tolerate network latency and cost
+> - Complex code generation, image generation, or other outputs better served by a larger, specialized model
+
+For the library event notices in the opening example, a usable result might simply list every date, time, and location correctly. Once you know what a usable result looks like, you can [choose the lightest option that meets that standard](https://developers.openai.com/api/docs/guides/model-selection).
+
 ## Evaluating LLMs
 
 How do researchers compare different large language models? Two commonly used approaches are benchmarking and human evaluation.
