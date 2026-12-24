@@ -41,8 +41,6 @@ Materials on this site may be revised or expanded as the course progresses.
 [Readings](modules/ai-concepts/concepts-readings.qmd)
 </div>
 
-**Assignment 1:** [Exploring an AI Tool for Information Work](assignments/explore-ai-tool.qmd) (starts in Module 2, due in Module 4)
-
 ### Part 2: Generative AI and Large Language Models
 
 **Module 5: Introduction to LLMs, Part 1 — How LLMs Work and Where They Run**  
@@ -87,7 +85,7 @@ Materials on this site may be revised or expanded as the course progresses.
 [Readings](modules/ai-governance/governance-readings.qmd)
 </div>
 
-### Part 3: AI Foundations and Final Project
+### Part 3: Other AI Paradigms and Future Directions
 
 **Module 11: Symbolic AI**  
 <div style="margin-left: 1.5rem;">
@@ -102,8 +100,6 @@ Materials on this site may be revised or expanded as the course progresses.
 [Discussion](modules/machine-learning/ml-discussion.qmd) ·
 [Readings](modules/machine-learning/ml-readings.qmd)
 </div>
-
-**Assignment 2:** [Learning AI with AI](assignments/learn-with-ai.qmd) (starts in Module 10, due in Module 12)
 
 **Module 13: Machine Learning Applications**  
 <div style="margin-left: 1.5rem;">
@@ -124,6 +120,14 @@ Materials on this site may be revised or expanded as the course progresses.
 [Content](modules/final-project/fproject-content.qmd) ·
 [Discussion](modules/final-project/fproject-discussion.qmd)
 </div>
+
+---
+
+## Course Assignments
+
+**Assignment 1:** [Exploring an AI Tool for Information Work](assignments/explore-ai-tool.qmd) (starts in Module 2, due in Module 4)
+
+**Assignment 2:** [Learning AI with AI](assignments/learn-with-ai.qmd) (starts in Module 10, due in Module 12)
 
 **Final Project:** [Human–AI Collaboration](assignments/haic.qmd) (starts in Module 9, check-ins in Modules 10, 11, and 13, final submission in Module 15)
 

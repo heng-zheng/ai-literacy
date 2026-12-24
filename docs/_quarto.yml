@@ -138,7 +138,7 @@ website:
                   href: modules/ai-governance/governance-discussion.qmd
                 - text: "Readings"
                   href: modules/ai-governance/governance-readings.qmd
-        - section: "Part 3: AI Foundations and Final Project"
+        - section: "Part 3: Other AI Paradigms and Future Directions"
           contents:
             - section: "Module 11: Symbolic AI"
               contents:
