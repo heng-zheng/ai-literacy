@@ -46,6 +46,17 @@ Think about:
 - how it might relate to your field  
 :::
 
+### Open science and access to AI research
+
+In December 2026, [Sam McCandlish](https://www.anthropic.com/news/expanding-safeguards-ai-research), a co-founder of Anthropic, announced that the company would restrict its next Claude Opus model’s assistance with LLM pretraining research. He said the goal was to give safety work more time to keep pace with AI development. He also said Anthropic’s internal research models were exempt from these restrictions.
+
+In a separate essay, [Fei-Fei Li](https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must), a professor of computer science at Stanford University, proposed *tiered openness*. She called for open academic datasets and benchmarks, access to sensitive models for vetted researchers, and independent testing of frontier models before release.
+
+**Further information**
+
+- [Sam McCandlish: Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- [Fei-Fei Li: Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now](https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must)
+
 ## Environmental cost
 
 AI systems require physical infrastructure. They depend on data centers, computing hardware, electricity, cooling, and networked services. For this reason, AI is not only a digital software. It also has material and environmental costs.
