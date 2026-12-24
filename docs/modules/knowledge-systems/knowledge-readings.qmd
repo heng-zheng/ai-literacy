@@ -18,6 +18,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 - [Combining AI tools with human validation to enrich cultural heritage metadata](https://pro.europeana.eu/post/combining-ai-tools-with-human-validation-to-enrich-cultural-heritage-metadata)
 - [Inventory of NARA Artificial Intelligence (AI) Use Cases](https://www.archives.gov/ai)
 - [OCLC cataloging with AI](https://www.oclc.org/en/connexion.html#catalog-with-ai). Watch the [presentation in the final session](https://www.oclc.org/go/en/events/cataloging-community-meeting/june-2025.html#final-session) (starting from 3:48 to 10:10) and review the [slides](https://www.oclc.org/content/dam/oclc/cataloging-subscription/cataloging-events/OCCM-2025-06-final-session.pdf#page=7.00)
+- [PCC Task Group on AI and Machine Learning for Cataloging and Metadata: Final Report](https://www.loc.gov/aba/pcc/taskgroup/AI-and-Machine-Learning-TG-final-report.pdf#page=6) (October 2025). See the Guiding Principles section.
 - [AI Competencies for Academic Library Workers](https://www.ala.org/acrl/standards/ai)
 - [Integrating AI into Library Systems: A Perspective on Applications and Challenges](https://doi.org/10.1145/3677389.3702568)
 - [The State of AI in the Enterprise: Deloitte's 2026 AI report tracking adoption and impact](https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/content/state-of-ai-in-the-enterprise.html)
