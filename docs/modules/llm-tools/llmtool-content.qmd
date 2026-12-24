@@ -74,6 +74,8 @@ As you read, consider:
 
 Some AI tools are designed to support research, reading, and source-based analysis. These tools often differ from general chatbots because they are built around specific source collections, scholarly infrastructure, or user-provided documents.
 
+[OpenScholar](https://pmc.ncbi.nlm.nih.gov/articles/PMC12935541/) retrieves passages from scientific papers and uses them to generate answers with citations that readers can check against the original sources.
+
 [**Scite**](https://scite.ai/) is a research tool centered on scholarly literature and citation context. One of its best known features is Smart Citations, which help users examine how one paper is cited by later papers. Rather than showing only that a citation exists, the system may help users inspect whether a citing paper appears to support, contrast with, or simply mention the cited work. This does not replace reading the paper itself, but it can help users move beyond citation counts alone.
 
 :::{.callout-tip title="Hands-on: Using Scite to inspect citation context and Assistant"}

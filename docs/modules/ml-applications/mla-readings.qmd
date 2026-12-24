@@ -26,6 +26,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 - [AI unlocks ancient Dead Sea Scrolls mystery](https://www.bbc.com/news/world-middle-east-56842712)
 - [Digitizing the paper of record: Archiving digital newspapers at the New York Times](https://doi.org/10.1177/14648849211023849)
+- Hope Dunbar and Kenneth Axford, [*Ethical AI Implementation in Archival Metadata Generation: A Case Study of the WBFO Radio Archive AI Pilot Project*](https://journals.sagepub.com/doi/full/10.1177/15501906261439250)
 - [Managing the risks of inevitably biased visual artificial intelligence systems](https://www.brookings.edu/articles/managing-the-risks-of-inevitably-biased-visual-artificial-intelligence-systems/)
 - [Computer Vision Tagging the Metropolitan Museum of Art's Collection: A Comparison of Three Systems](https://doi.org/10.1145/3446621)
 - [Unmasking the bias in facial recognition algorithms](https://mitsloan.mit.edu/ideas-made-to-matter/unmasking-bias-facial-recognition-algorithms)

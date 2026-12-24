@@ -17,6 +17,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
     - [Clinical Guidelines](https://advance.uky.edu/clinical-guidelines)
     - [Professional Guidelines](https://advance.uky.edu/sites/default/files/2025-07/ukadvance-professional-use-approved.pdf)
     - [Research Recommendations](https://advance.uky.edu/sites/default/files/2025-06/ukadvance-research-guidelines-2025-approved.pdf)
+- [Open-source AI tool beats giant LLMs in literature reviews — and gets citations right](https://www.nature.com/articles/d41586-026-00347-9) ([OpenScholar research paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12935541/))
 - [AI for Science 2025](https://www.nature.com/articles/d42473-025-00161-3)
 - [Artificial intelligence in drug development](https://doi.org/10.1038/s41591-024-03434-4)
 - [Social science researchers use AI to simulate human subjects](https://news.stanford.edu/stories/2025/07/ai-social-science-research-simulated-human-subjects)

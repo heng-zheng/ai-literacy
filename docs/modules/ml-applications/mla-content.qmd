@@ -585,6 +585,7 @@ Machine learning can support large-scale metadata creation and enhancement for d
 
 These tools can improve efficiency, particularly for large backlogs. Final metadata decisions, however, remain a professional responsibility.
 
+In the [WBFO Radio Archive pilot](https://journals.sagepub.com/doi/full/10.1177/15501906261439250), archivists used generative AI to draft descriptions from radio transcripts and checked the drafts for accuracy and consistency with archival standards.
 
 ### Discovery, Ranking, and Recommendation
 
