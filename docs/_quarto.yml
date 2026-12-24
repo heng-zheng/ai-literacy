@@ -45,6 +45,14 @@ website:
             href: modules/future-of-ai/future-content.qmd
           - text: "Module 15"
             href: modules/final-project/fproject-content.qmd
+      - text: "Assignments"
+        menu:
+          - text: "Assignment 1"
+            href: assignments/explore-ai-tool.qmd
+          - text: "Assignment 2"
+            href: assignments/learn-with-ai.qmd
+          - text: "Final Project"
+            href: assignments/haic.qmd
       - text: "AI Watchlist"
         href: resources.qmd
 
