@@ -16,6 +16,16 @@ For a research question such as how public libraries teach AI literacy, [Gemini 
 
 At the same time, agentic systems can introduce additional risks. If they are connected to files, messages, or external tools, they may expose sensitive information or take unintended actions if they are not carefully configured and monitored.
 
+## How an Agent Decides What to Do Next
+
+After asking about Saturday reservations at Orbit-7 Library, the student follows up with “What about the holiday weekend?” The earlier messages tell the agent that the student is still asking how long they can reserve a study room. If the student has not specified which holiday weekend, the agent can ask for the date and then look up the notice for that weekend.
+
+The way a system coordinates these steps is called **orchestration**. It can follow rules set in advance or use the results of one step to decide what to do next. In the [Microsoft Copilot harness](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/understand-harnesses#copilot-harness-reasoning-loop), the system “evaluates the result (observe), and then determines the next step (decide).” If the holiday notice lists opening hours but gives no reservation limit, the library agent can say it could not confirm the limit and direct the student to library staff.
+
+The **harness** is the software that runs the agent. As Microsoft explains in its [overview of harnesses](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview), the harness “determines when to call the model, what components to send it, interprets what comes back, and calls the right tools.” When the student provides the date in the chat, the harness can send that date and the earlier reservation question to the model. If the model requests a search, the harness runs the search tool and sends the results back to the model.
+
+Suppose the student also wants to know which rooms are free. The library could connect its booking system to the agent through the **Model Context Protocol (MCP)**, an [“open-source standard for connecting AI applications to external systems”](https://modelcontextprotocol.io/docs/getting-started/intro). The agent can use MCP to find out which tools the library makes available and call the one that checks room availability. It sends the date through the MCP connection and gets back a list of open time slots. To make a reservation through that same connection, the agent would need access to a tool with permission to create a booking.
+
 :::{.callout-tip title="Hands-on: Trying an AI Agent with Microsoft Copilot"}
 
 
