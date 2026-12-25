@@ -1,4 +1,5 @@
 ---
+pagetitle: "Final Project Submission — Discussion"
 sidebar: modules
 ---
 

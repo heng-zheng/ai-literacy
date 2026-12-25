@@ -1,3 +1,7 @@
+---
+pagetitle: "Learning AI with AI"
+---
+
 # Assignment 2: Learning AI with AI
 
 ## Objective

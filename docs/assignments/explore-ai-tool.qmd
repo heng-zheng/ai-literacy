@@ -1,3 +1,7 @@
+---
+pagetitle: "Exploring an AI Tool for Information Work"
+---
+
 # Assignment 1 - Exploring an AI Tool for Information Work 
 
 ## Objective

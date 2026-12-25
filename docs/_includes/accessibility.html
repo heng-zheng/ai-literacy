@@ -1,0 +1,36 @@
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // Give Quarto's generated previous and next links the destination's module name.
+  const destinations = new Map();
+  for (const link of document.querySelectorAll("#quarto-sidebar a.sidebar-link[href]")) {
+    const moduleSection = link.closest(".sidebar-section");
+    const heading = moduleSection?.parentElement.querySelector(":scope > .sidebar-item-container .menu-text");
+    const moduleName = heading?.textContent.trim().replace(/^Module \d+:\s*/, "");
+    if (moduleName) {
+      destinations.set(new URL(link.href).pathname, moduleName);
+    }
+  }
+
+  for (const link of document.querySelectorAll(".page-navigation .pagination-link")) {
+    const text = link.querySelector(".nav-page-text");
+    const label = text?.textContent.trim();
+    const moduleName = destinations.get(new URL(link.href).pathname);
+    if (moduleName && /^(Content|Discussion|Readings)$/.test(label)) {
+      const fullLabel = `${label} — ${moduleName}`;
+      text.textContent = fullLabel;
+      link.setAttribute("aria-label", fullLabel);
+    }
+  }
+
+  // Quarto's overlay can leave focus on the body when it is removed.
+  let searchWasOpen = false;
+  const searchObserver = new MutationObserver(() => {
+    const searchIsOpen = Boolean(document.querySelector(".aa-DetachedOverlay"));
+    if (searchWasOpen && !searchIsOpen && document.activeElement === document.body) {
+      document.querySelector("#quarto-search .aa-DetachedSearchButton")?.focus({ preventScroll: true });
+    }
+    searchWasOpen = searchIsOpen;
+  });
+  searchObserver.observe(document.body, { childList: true });
+});
+</script>

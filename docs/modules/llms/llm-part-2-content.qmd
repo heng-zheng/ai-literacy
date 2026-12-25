@@ -1,4 +1,5 @@
 ---
+pagetitle: "LLM Evaluation, Multimodality, and Limitations — Content"
 sidebar: modules
 ---
 
@@ -280,49 +281,13 @@ For this reason, discussions of AGI should be approached with caution. Strong pe
 - [Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/)
 - [The AI revolution is running out of data. What can researchers do?](https://doi.org/10.1038/d41586-024-03990-2)
 - [Anthropic: A small number of samples can poison LLMs of any size](https://www.anthropic.com/research/small-samples-poison)
-- Yann LeCun: We Won't Reach AGI By Scaling Up LLMS
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/4__gg83s_Do"
-        title="Yann LeCun: We Won't Reach AGI By Scaling Up LLMS"
-        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-    </iframe>
-</div>
+- [Yann LeCun: We Won't Reach AGI By Scaling Up LLMS](https://www.youtube.com/watch?v=4__gg83s_Do)
 
-- Richard Sutton – Father of RL thinks LLMs are a dead end
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/21EYKqUsPfg"
-        title="Richard Sutton – Father of RL thinks LLMs are a dead end"
-        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-    </iframe>
-</div>
+- [Richard Sutton – Father of RL thinks LLMs are a dead end](https://www.youtube.com/watch?v=21EYKqUsPfg)
 
-- How close is AGI? What the experts say.
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/Z6q2iJZmvOM"
-        title="How close is AGI? What the experts say."
-        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-    </iframe>
-</div>
+- [How close is AGI? What the experts say.](https://www.youtube.com/watch?v=Z6q2iJZmvOM)
 
-- Is AI Hiding Its Full Power? With Geoffrey Hinton
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/l6ZcFa8pybE"
-        title="Is AI Hiding Its Full Power? With Geoffrey Hinton"
-        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-    </iframe>
-</div>
+- [Is AI Hiding Its Full Power? With Geoffrey Hinton](https://www.youtube.com/watch?v=l6ZcFa8pybE)
 
 ## Concerns of AI
 

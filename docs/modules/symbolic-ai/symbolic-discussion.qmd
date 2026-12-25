@@ -1,4 +1,5 @@
 ---
+pagetitle: "Symbolic AI — Discussion"
 sidebar: modules
 ---
 

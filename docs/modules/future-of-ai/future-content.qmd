@@ -1,4 +1,5 @@
 ---
+pagetitle: "Future of AI — Content"
 sidebar: modules
 ---
 
@@ -71,29 +72,9 @@ At the same time, views on this issue are not one-sided. Some people are concern
 
 **Further information**
 
-- Business Insider: 
-Exposing The Dark Side of America's AI Data Center Explosion
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/t-8TDOFqkQA"
-        title="Exposing The Dark Side of America's AI Data Center Explosion | View From Above | Business Insider"
-        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-    </iframe>
-</div>
+- Business Insider: [Exposing The Dark Side of America's AI Data Center Explosion](https://www.youtube.com/watch?v=t-8TDOFqkQA)
 
-- Sims Witherspoon: Can AI Help Solve the Climate Crisis?
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/RNhbqQefPSg"
-        title="
-Can AI Help Solve the Climate Crisis? | Sims Witherspoon | TED"
-        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-    </iframe>
-</div>
+- [Sims Witherspoon: Can AI Help Solve the Climate Crisis?](https://www.youtube.com/watch?v=RNhbqQefPSg)
 
 - [Pew Research: What we know about energy use at U.S. data centers amid the AI boom](https://www.pewresearch.org/short-reads/2025/10/24/what-we-know-about-energy-use-at-us-data-centers-amid-the-ai-boom/)
 - [OpenAI: How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)

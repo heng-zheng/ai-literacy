@@ -1,4 +1,5 @@
 ---
+pagetitle: "Generative AI Tools — Readings"
 sidebar: modules
 ---
 

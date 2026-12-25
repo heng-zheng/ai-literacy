@@ -24,6 +24,28 @@ a:hover {
   color: #111111 !important;
 }
 
+.navbar .navbar-brand-container {
+  min-width: 0;
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.page-navigation .nav-page {
+  min-width: 0;
+}
+
+.page-navigation .nav-page-text {
+  overflow-wrap: anywhere;
+}
+
+main.content {
+  overflow-wrap: anywhere;
+}
+
 .sidebar nav[role="doc-toc"] ul > li > a.active,
 .sidebar nav[role="doc-toc"] ul > li > ul > li > a.active {
   color: #0033A0 !important;
@@ -57,6 +79,12 @@ details.image-source > summary {
 details.image-source > *:not(summary) {
   font-size: 0.8rem !important;
   margin-top: 0.4rem !important;
+  overflow-wrap: anywhere;
+}
+
+.rdf-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .figure-row {

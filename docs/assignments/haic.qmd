@@ -1,3 +1,7 @@
+---
+pagetitle: "Human–AI Collaboration — Final Project"
+---
+
 # Assignment 3: Human–AI Collaboration
 
 In this project, you will build, test, and evaluate an agent in Microsoft Copilot Studio. Choose a focused task in library, information, or ICT work. Use your UK account to create the agent, give it instructions and a knowledge source, and examine how it responds.

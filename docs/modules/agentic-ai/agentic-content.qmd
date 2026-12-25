@@ -1,4 +1,5 @@
 ---
+pagetitle: "Agentic AI — Content"
 sidebar: modules
 ---
 

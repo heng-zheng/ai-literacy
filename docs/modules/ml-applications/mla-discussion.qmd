@@ -1,4 +1,5 @@
 ---
+pagetitle: "Machine Learning Applications — Discussion"
 sidebar: modules
 ---
 

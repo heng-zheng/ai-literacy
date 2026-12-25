@@ -1,4 +1,5 @@
 ---
+pagetitle: "Symbolic AI — Readings"
 sidebar: modules
 ---
 

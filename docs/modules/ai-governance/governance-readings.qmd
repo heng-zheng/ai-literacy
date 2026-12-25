@@ -1,4 +1,5 @@
 ---
+pagetitle: "AI Policy and Governance — Readings"
 sidebar: modules
 ---
 

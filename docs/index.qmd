@@ -13,112 +13,112 @@ Materials on this site may be revised or expanded as the course progresses.
 
 ### Part 1: AI and Information Professions
 
-**Module 1: Introduction to AI and Information Professions**  
+#### Module 1: Introduction to AI and Information Professions
 <div style="margin-left: 1.5rem;">
-[Content](modules/intro-ai/intro-content.qmd) ·
-[Discussion](modules/intro-ai/intro-discussion.qmd) ·
-[Readings](modules/intro-ai/intro-readings.qmd)
+[Content](modules/intro-ai/intro-content.qmd){aria-label="Content — Introduction to AI and Information Professions"} ·
+[Discussion](modules/intro-ai/intro-discussion.qmd){aria-label="Discussion — Introduction to AI and Information Professions"} ·
+[Readings](modules/intro-ai/intro-readings.qmd){aria-label="Readings — Introduction to AI and Information Professions"}
 </div>
 
-**Module 2: AI for Search, Discovery, Recommendation, Knowledge Management, and Information Systems**  
+#### Module 2: AI for Search, Discovery, Recommendation, Knowledge Management, and Information Systems
 <div style="margin-left: 1.5rem;">
-[Content](modules/search-discovery/search-content.qmd) ·
-[Discussion](modules/knowledge-systems/knowledge-discussion.qmd) ·
-[Readings](modules/search-discovery/search-readings.qmd)
+[Content](modules/search-discovery/search-content.qmd){aria-label="Content — AI for Search, Discovery, Recommendation, Knowledge Management, and Information Systems"} ·
+[Discussion](modules/knowledge-systems/knowledge-discussion.qmd){aria-label="Discussion — AI for Search, Discovery, Recommendation, Knowledge Management, and Information Systems"} ·
+[Readings](modules/search-discovery/search-readings.qmd){aria-label="Readings — AI for Search, Discovery, Recommendation, Knowledge Management, and Information Systems"}
 </div>
 
-**Module 3: AI, Communication, and Society**  
+#### Module 3: AI, Communication, and Society
 <div style="margin-left: 1.5rem;">
-[Content](modules/ai-society/society-content.qmd) ·
-[Discussion](modules/ai-society/society-discussion.qmd) ·
-[Readings](modules/ai-society/society-readings.qmd)
+[Content](modules/ai-society/society-content.qmd){aria-label="Content — AI, Communication, and Society"} ·
+[Discussion](modules/ai-society/society-discussion.qmd){aria-label="Discussion — AI, Communication, and Society"} ·
+[Readings](modules/ai-society/society-readings.qmd){aria-label="Readings — AI, Communication, and Society"}
 </div>
 
-**Module 4: Concepts for Understanding AI**  
+#### Module 4: Concepts for Understanding AI
 <div style="margin-left: 1.5rem;">
-[Content](modules/ai-concepts/concepts-content.qmd) ·
-[Discussion](modules/ai-concepts/concepts-discussion.qmd) ·
-[Readings](modules/ai-concepts/concepts-readings.qmd)
+[Content](modules/ai-concepts/concepts-content.qmd){aria-label="Content — Concepts for Understanding AI"} ·
+[Discussion](modules/ai-concepts/concepts-discussion.qmd){aria-label="Discussion — Concepts for Understanding AI"} ·
+[Readings](modules/ai-concepts/concepts-readings.qmd){aria-label="Readings — Concepts for Understanding AI"}
 </div>
 
 ### Part 2: Generative AI and Large Language Models
 
-**Module 5: Introduction to LLMs, Part 1 — How LLMs Work and Where They Run**  
+#### Module 5: Introduction to LLMs, Part 1 — How LLMs Work and Where They Run
 <div style="margin-left: 1.5rem;">
-[Content](modules/llms/llm-content.qmd) ·
-[Discussion](modules/llms/llm-model-selection-discussion.qmd) ·
-[Readings](modules/llms/llm-readings.qmd)
+[Content](modules/llms/llm-content.qmd){aria-label="Content — Introduction to LLMs, Part 1 — How LLMs Work and Where They Run"} ·
+[Discussion](modules/llms/llm-model-selection-discussion.qmd){aria-label="Discussion — Introduction to LLMs, Part 1 — How LLMs Work and Where They Run"} ·
+[Readings](modules/llms/llm-readings.qmd){aria-label="Readings — Introduction to LLMs, Part 1 — How LLMs Work and Where They Run"}
 </div>
 
-**Module 6: Introduction to LLMs, Part 2 — Evaluation, Multimodality, and Limitations**  
+#### Module 6: Introduction to LLMs, Part 2 — Evaluation, Multimodality, and Limitations
 <div style="margin-left: 1.5rem;">
-[Content](modules/llms/llm-part-2-content.qmd) ·
-[Discussion](modules/llms/llm-discussion.qmd) ·
-[Readings](modules/llms/llm-part-2-readings.qmd)
+[Content](modules/llms/llm-part-2-content.qmd){aria-label="Content — Introduction to LLMs, Part 2 — Evaluation, Multimodality, and Limitations"} ·
+[Discussion](modules/llms/llm-discussion.qmd){aria-label="Discussion — Introduction to LLMs, Part 2 — Evaluation, Multimodality, and Limitations"} ·
+[Readings](modules/llms/llm-part-2-readings.qmd){aria-label="Readings — Introduction to LLMs, Part 2 — Evaluation, Multimodality, and Limitations"}
 </div>
 
-**Module 7: Prompting and Context** 
+#### Module 7: Prompting and Context
 <div style="margin-left: 1.5rem;"> 
-[Content](modules/prompting/prompt-content.qmd) ·
-[Discussion](modules/prompting/prompt-discussion.qmd) ·
-[Readings](modules/prompting/prompt-readings.qmd)
+[Content](modules/prompting/prompt-content.qmd){aria-label="Content — Prompting and Context"} ·
+[Discussion](modules/prompting/prompt-discussion.qmd){aria-label="Discussion — Prompting and Context"} ·
+[Readings](modules/prompting/prompt-readings.qmd){aria-label="Readings — Prompting and Context"}
 </div>
 
-**Module 8: Generative AI Tools**  
+#### Module 8: Generative AI Tools
 <div style="margin-left: 1.5rem;">
-[Content](modules/llm-tools/llmtool-content.qmd) ·
-[Discussion](modules/llm-tools/llmtool-discussion.qmd) ·
-[Readings](modules/llm-tools/llmtool-readings.qmd)
+[Content](modules/llm-tools/llmtool-content.qmd){aria-label="Content — Generative AI Tools"} ·
+[Discussion](modules/llm-tools/llmtool-discussion.qmd){aria-label="Discussion — Generative AI Tools"} ·
+[Readings](modules/llm-tools/llmtool-readings.qmd){aria-label="Readings — Generative AI Tools"}
 </div>
 
-**Module 9: Agentic AI**  
+#### Module 9: Agentic AI
 <div style="margin-left: 1.5rem;">
-[Content](modules/agentic-ai/agentic-content.qmd) ·
-[Discussion](modules/agentic-ai/agentic-discussion.qmd) ·
-[Readings](modules/agentic-ai/agentic-readings.qmd)
+[Content](modules/agentic-ai/agentic-content.qmd){aria-label="Content — Agentic AI"} ·
+[Discussion](modules/agentic-ai/agentic-discussion.qmd){aria-label="Discussion — Agentic AI"} ·
+[Readings](modules/agentic-ai/agentic-readings.qmd){aria-label="Readings — Agentic AI"}
 </div>
 
-**Module 10: AI Policy and Governance**  
+#### Module 10: AI Policy and Governance
 <div style="margin-left: 1.5rem;">
-[Content](modules/ai-governance/governance-content.qmd) ·
-[Discussion](modules/ai-governance/governance-discussion.qmd) ·
-[Readings](modules/ai-governance/governance-readings.qmd)
+[Content](modules/ai-governance/governance-content.qmd){aria-label="Content — AI Policy and Governance"} ·
+[Discussion](modules/ai-governance/governance-discussion.qmd){aria-label="Discussion — AI Policy and Governance"} ·
+[Readings](modules/ai-governance/governance-readings.qmd){aria-label="Readings — AI Policy and Governance"}
 </div>
 
 ### Part 3: Other AI Paradigms and Future Directions
 
-**Module 11: Symbolic AI**  
+#### Module 11: Symbolic AI
 <div style="margin-left: 1.5rem;">
-[Content](modules/symbolic-ai/symbolic-content.qmd) ·
-[Discussion](modules/symbolic-ai/symbolic-discussion.qmd) ·
-[Readings](modules/symbolic-ai/symbolic-readings.qmd)
+[Content](modules/symbolic-ai/symbolic-content.qmd){aria-label="Content — Symbolic AI"} ·
+[Discussion](modules/symbolic-ai/symbolic-discussion.qmd){aria-label="Discussion — Symbolic AI"} ·
+[Readings](modules/symbolic-ai/symbolic-readings.qmd){aria-label="Readings — Symbolic AI"}
 </div>
 
-**Module 12: Machine Learning Foundations**  
+#### Module 12: Machine Learning Foundations
 <div style="margin-left: 1.5rem;">
-[Content](modules/machine-learning/ml-content.qmd) ·
-[Discussion](modules/machine-learning/ml-discussion.qmd) ·
-[Readings](modules/machine-learning/ml-readings.qmd)
+[Content](modules/machine-learning/ml-content.qmd){aria-label="Content — Machine Learning Foundations"} ·
+[Discussion](modules/machine-learning/ml-discussion.qmd){aria-label="Discussion — Machine Learning Foundations"} ·
+[Readings](modules/machine-learning/ml-readings.qmd){aria-label="Readings — Machine Learning Foundations"}
 </div>
 
-**Module 13: Machine Learning Applications**  
+#### Module 13: Machine Learning Applications
 <div style="margin-left: 1.5rem;">
-[Content](modules/ml-applications/mla-content.qmd) ·
-[Discussion](modules/ml-applications/mla-discussion.qmd) ·
-[Readings](modules/ml-applications/mla-readings.qmd)
+[Content](modules/ml-applications/mla-content.qmd){aria-label="Content — Machine Learning Applications"} ·
+[Discussion](modules/ml-applications/mla-discussion.qmd){aria-label="Discussion — Machine Learning Applications"} ·
+[Readings](modules/ml-applications/mla-readings.qmd){aria-label="Readings — Machine Learning Applications"}
 </div>
 
-**Module 14: Future of AI**  
+#### Module 14: Future of AI
 <div style="margin-left: 1.5rem;">
-[Content](modules/future-of-ai/future-content.qmd) ·
-[Discussion](modules/future-of-ai/future-discussion.qmd) ·
-[Readings](modules/future-of-ai/future-readings.qmd)
+[Content](modules/future-of-ai/future-content.qmd){aria-label="Content — Future of AI"} ·
+[Discussion](modules/future-of-ai/future-discussion.qmd){aria-label="Discussion — Future of AI"} ·
+[Readings](modules/future-of-ai/future-readings.qmd){aria-label="Readings — Future of AI"}
 </div>
 
-**Module 15: Final Project Submission**  
+#### Module 15: Final Project Submission
 <div style="margin-left: 1.5rem;">
-[Content](modules/final-project/fproject-content.qmd) ·
-[Discussion](modules/final-project/fproject-discussion.qmd)
+[Content](modules/final-project/fproject-content.qmd){aria-label="Content — Final Project Submission"} ·
+[Discussion](modules/final-project/fproject-discussion.qmd){aria-label="Discussion — Final Project Submission"}
 </div>
 
 ---

@@ -1,3 +1,7 @@
+---
+pagetitle: "AI Watchlist"
+---
+
 # AI Watchlist
 
 Not required reading. A lightweight stream of items I’m currently following.  

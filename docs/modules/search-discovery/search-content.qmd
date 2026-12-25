@@ -1,4 +1,5 @@
 ---
+pagetitle: "Search, Discovery, Recommendation, Knowledge Management, and Information Systems — Content"
 sidebar: modules
 aliases:
   - /modules/knowledge-systems/knowledge-content.html

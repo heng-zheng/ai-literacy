@@ -1,4 +1,5 @@
 ---
+pagetitle: "AI, Communication, and Society — Content"
 sidebar: modules
 ---
 
@@ -85,16 +86,7 @@ Many users notice this in everyday use. After clicking on or interacting with a 
 
 **Further information:**
 
-- [Generative Echo Chamber? Effect of LLM-Powered Search Systems on Diverse Information Seeking](https://doi.org/10.1145/3613904.3642459). You can also check the authors' presentation:
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/s2A0YVr4vP8"
-    title="Generative Echo Chamber? Effect of LLM-Powered Search Systems on Diverse Information Seeking"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
+- [Generative Echo Chamber? Effect of LLM-Powered Search Systems on Diverse Information Seeking](https://doi.org/10.1145/3613904.3642459). You can also check the authors' presentation, [Generative Echo Chamber? Effect of LLM-Powered Search Systems on Diverse Information Seeking](https://www.youtube.com/watch?v=s2A0YVr4vP8).
 
 ## Automated Content Moderation
 
@@ -174,16 +166,7 @@ In practice, intervention matters as much as detection. Labeling, downranking, r
 
 **Further information**
 
-- Social media and the age of AI misinformation | Aishwarya Reganti | TEDxJacksonville
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/lVkJsTY_n8Q"
-    title="Social media and the age of AI misinformation | Aishwarya Reganti | TEDxJacksonville"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
+- [Social media and the age of AI misinformation | Aishwarya Reganti | TEDxJacksonville](https://www.youtube.com/watch?v=lVkJsTY_n8Q)
 
 ## Deepfakes and Synthetic Media
 
@@ -226,27 +209,9 @@ In response, platforms and regulators increasingly emphasize labeling and disclo
 
 **Further information**
 
-- AI news videos blur line between real and fake reports
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/SRA4brHXBBQ"
-    title="AI news videos blur line between real and fake reports"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
+- [AI news videos blur line between real and fake reports](https://www.youtube.com/watch?v=SRA4brHXBBQ)
 
-- Is Sienna Rose AI-generated? New music artist divides listeners
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/qLIosCiA4jA"
-    title="Is Sienna Rose AI-generated? New music artist divides listeners"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
+- [Is Sienna Rose AI-generated? New music artist divides listeners](https://www.youtube.com/watch?v=qLIosCiA4jA)
 
 - [Seeing is no longer believing: Artificial Intelligence’s impact on photojournalism](https://jsk.stanford.edu/news/seeing-no-longer-believing-artificial-intelligences-impact-photojournalism)
 

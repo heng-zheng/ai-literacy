@@ -1,4 +1,5 @@
 ---
+pagetitle: "Search, Discovery, Recommendation, Knowledge Management, and Information Systems — Discussion"
 sidebar: modules
 ---
 

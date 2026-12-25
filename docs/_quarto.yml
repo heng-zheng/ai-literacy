@@ -193,6 +193,7 @@ format:
       - cosmo
       - stylesheets/quarto-theme.scss
     css: stylesheets/quarto-extra.css
+    include-after-body: _includes/accessibility.html
     toc: true
     toc-location: right
     code-copy: true

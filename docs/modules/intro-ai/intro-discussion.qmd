@@ -1,4 +1,5 @@
 ---
+pagetitle: "Introduction to AI and Information Professions — Discussion"
 sidebar: modules
 ---
 

@@ -1,4 +1,5 @@
 ---
+pagetitle: "Generative AI Tools — Discussion"
 sidebar: modules
 ---
 

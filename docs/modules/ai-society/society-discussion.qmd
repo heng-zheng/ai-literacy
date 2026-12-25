@@ -1,4 +1,5 @@
 ---
+pagetitle: "AI, Communication, and Society — Discussion"
 sidebar: modules
 ---
 

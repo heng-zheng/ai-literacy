@@ -1,4 +1,5 @@
 ---
+pagetitle: "AI Policy and Governance — Discussion"
 sidebar: modules
 ---
 

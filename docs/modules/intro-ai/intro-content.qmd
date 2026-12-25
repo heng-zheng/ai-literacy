@@ -1,4 +1,5 @@
 ---
+pagetitle: "Introduction to AI and Information Professions — Content"
 sidebar: modules
 ---
 
@@ -19,15 +20,8 @@ Another widely cited definition comes from *Artificial Intelligence: A Modern Ap
 In public discourse, AI is often conflated with machine learning (ML). From the perspective of many AI researchers, however, ML is not equivalent to AI; rather, it is a subfield within AI. By the same logic, neural networks, deep learning, and even large language models are all sub-concepts within the broader domain of AI.
 
 Also see the following talk from Mustafa Suleyman, current Microsoft AI CEO, for his opinions on what AI is:
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/KKNCiRWd_j0"
-    title="What Is an AI Anyway?"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
+
+[What Is an AI Anyway?](https://www.youtube.com/watch?v=KKNCiRWd_j0)
 
 ## AI Literacy
 
@@ -397,31 +391,13 @@ In the era of generative AI, AI technologies are everywhere:
     - AI Overviews provide quick summaries of key information. Summaries include links to external web sources for further exploration
     - Support multimodal interaction with users, enabling them to search with text, voice, images, and visual context.
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/qbqZQFOVfA8"
-    title="AI Mode: A New Experiment in Google Search"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
+[AI Mode: A New Experiment in Google Search](https://www.youtube.com/watch?v=qbqZQFOVfA8)
 
 
 - Video platforms such as YouTube use personalized recommendation systems and [generative AI features](https://support.google.com/youtube/answer/14110396?hl=en) that allow users to ask questions about videos.
 - Writing assistant tools, such as Grammarly, can help non-native speakers identify and correct grammatical issues.
 - [AI-powered chatbots](https://www.ibm.com/think/topics/ai-customer-service-chatbots) for customer support and FAQs. 
-- Generative AI models can create videos from text prompts, such as [OpenAI's Sora](https://openai.com/index/video-generation-models-as-world-simulators/). The following example shows a short welcoming video generated using Sora with the prompt below.
-
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/kFbg19Ic0O0"
-    title="Sora 2 generated welcoming video"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
+- Generative AI models can create videos from text prompts, such as [OpenAI's Sora](https://openai.com/index/video-generation-models-as-world-simulators/).
 
 Prompt used for video generation ([Sora](https://sora.chatgpt.com/))
 
