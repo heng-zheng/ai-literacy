@@ -193,17 +193,7 @@ Open the online Clingo environment: [https://potassco.org/clingo/run/](https://p
 
 Choose one of the existing example programs provided on the page.
 
-Here is a quick demo for how to run a logic program using Clingo:
-
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-<iframe
-    src="https://www.youtube-nocookie.com/embed/Bnz28FnzyXw"
-    title="Clingo demo"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-</iframe>
-</div>    
+Click **Run**. When Clingo finishes, read the result in the **Output** area.
 
 As you explore, consider:
 
@@ -339,12 +329,23 @@ Use the interface to browse categories related to Artificial Intelligence.
 <figure class="course-figure">
     <img class="course-figure-img full-img"
         src="../../assets/images/acm-ccs-ai.png"
-        alt="A screenshot of CCS">
+        alt="ACM Computing Classification System showing Artificial intelligence under Computing methodologies.">
     <figcaption>
     <em>A screenshot of CCS</em>
     </figcaption>
 </figure>
 </div>    
+
+In the ACM Computing Classification System (CCS), **Artificial intelligence** is a category under **Computing methodologies**. The screenshot shows eight categories under **Artificial intelligence**:
+
+- Natural language processing
+- Knowledge representation and reasoning
+- Planning and scheduling
+- Search methodologies
+- Control methods
+- Philosophical/theoretical foundations of artificial intelligence
+- Distributed artificial intelligence
+- Computer vision
 
 As you explore, notice:
 
@@ -541,19 +542,7 @@ This query retrieves up to 80 individuals who:
 
 You do not need to understand the SPARQL syntax. Focus on what the query is asking and what results it produces.
 
-After the results appear, switch the display mode to “Graph.”
-
-If you need guidance, you may watch this short demonstration:
-
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/zzaG0dA6BwQ"
-    title="Wikidata query demo"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
+After the results appear, open the display menu above the results and select **Graph**.
 
 In the graph view, observe:
 
@@ -593,7 +582,7 @@ One influential framework for analyzing arguments is the Toulmin model, proposed
   <figure class="course-figure">
     <img class="course-figure-img full-img"
          src="../../assets/images/toulmin_model.png"
-         alt="Graphical representation of Toulmin's argument model showing fact, warrant, backing, rebuttal, and conclusion">
+         alt="Toulmin’s argument model illustrated with an argument about whether Rick will get sunburned.">
     <figcaption><em>Toulmin's Argument Model</em></figcaption>
 
     <details class="image-source">
@@ -621,6 +610,8 @@ The model breaks an argument into several components:
 - Qualifier: An indication of the strength of the conclusion, such as “probably” or “likely.”
 
 - Rebuttal: Conditions or counterexamples that might weaken or defeat the conclusion.
+
+In the figure, the fact is that Rick has fair skin, red hair, and freckles and spent the previous day sunbathing. The conclusion is that he will probably get badly sunburned. The warrant connects the two by saying that people with those features tend to burn easily. The backing explains that melanin helps protect skin from sunburn. “Probably” qualifies the conclusion. The rebuttal points out that Rick’s parents have similar features and rarely burn, even when they spend time outside.
 
 :::{.callout-tip title="Hands on: Exploring structured argumentation with Kialo"}
 
