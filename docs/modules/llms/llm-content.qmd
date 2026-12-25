@@ -268,6 +268,8 @@ Suppose you want to extract the dates, times, and locations from a set of librar
 
 How can you get a model to run on your own computer? An **open-weight model** [“makes its trained numerical settings available for others to obtain and use under specified terms”](https://hsph.harvard.edu/advanced-learning-academy/news/open-source-vs-open-weight-models/). Those settings are the weights we introduced earlier. For example, you could download a version of [Google’s Gemma](https://gemma.ai/get-started/#whats-next) and run it with suitable software and hardware. You could also use a hosted service that offers the same model. Access to the weights gives you a choice about where to run the model.
 
+In a [December 2026 analysis of laptop-sized open models](https://epoch.ai/data-insights/laptop-open-models-eci-gap), Epoch AI estimated that “Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI).”
+
 [Microsoft Learn’s guide to choosing between cloud-based and local AI models](https://learn.microsoft.com/en-us/windows/ai/cloud-ai#route-by-task-complexity) gives the following examples.
 
 > **Favor the local model for tasks such as:**

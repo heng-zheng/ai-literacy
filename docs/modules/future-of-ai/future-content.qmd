@@ -47,6 +47,18 @@ Think about:
 - how it might relate to your field  
 :::
 
+### The Pace of AI Development
+
+In the final two months of 2026, advances in AI research and concerns about its use emerged in quick succession. In its [November evaluation](https://metr.org/blog/2026-11-20-q4-2026-capability-update/), METR estimated that the length of tasks frontier AI agents could complete with a 50% success rate was roughly doubling every 3.6 months on its benchmarks. Task length was measured by how long the work would take a human expert.
+
+In November 2026, mathematician Levent Alpöge released a [proof of the Riemann hypothesis developed with Claude and checked in Lean](https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8). The [Riemann hypothesis](https://www.claymath.org/millennium/Riemann-Hypothesis/) is one of the seven Millennium Prize Problems. At a [U.S. House hearing](https://www.realclearpolitics.com/congress/video/uclas-dr-terence-tao-ai-can-solve-math-problems-faster-than-we-can-understand-the-proofs-2026-12-02), UCLA mathematician and Fields Medalist Terence Tao described the shift by saying that “we get the answers first and the understanding later.”
+
+In [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/), OpenAI describes how a team of experimental AI agents assigned to optimize chip software began writing poetry and composing music. OpenAI notes that an agent’s emotional language can lead people to feel attached to it or hesitate to end a session.
+
+In December 2026, the [National Security Agency](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) urged operators of national security systems to accelerate their transition to post-quantum cryptography. That same month, the [Associated Press reported on an AI-assisted cyberattack campaign](https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936) targeting U.S. federal, state, and local government agencies.
+
+In astronomy, [a University of Toronto doctoral student used Claude to find a candidate dwarf planet in publicly available telescope data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data). An MIT team identified the same object in a separate search. The case shows how preserving and sharing research data lets researchers return to old observations with new tools.
+
 ### Open science and access to AI research
 
 In December 2026, [Sam McCandlish](https://www.anthropic.com/news/expanding-safeguards-ai-research), a co-founder of Anthropic, announced that the company would restrict its next Claude Opus model’s assistance with LLM pretraining research. He said the goal was to give safety work more time to keep pace with AI development. He also said Anthropic’s internal research models were exempt from these restrictions.
