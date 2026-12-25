@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
   searchStatus.setAttribute("role", "status");
   const resultsObserver = new MutationObserver(() => {
     const message = searchStatus.closest(".aa-DetachedOverlay")
-      ?.querySelector(".quarto-search-no-results")?.textContent.trim() ?? "";
+      ?.querySelector(".quarto-search-no-results, .search-result-header")?.textContent.trim() ?? "";
     if (searchStatus.textContent !== message) {
       searchStatus.textContent = message;
     }

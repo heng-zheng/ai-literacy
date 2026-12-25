@@ -46,6 +46,23 @@ main.content {
   overflow-wrap: anywhere;
 }
 
+@media (max-width: 991.98px) {
+  #quarto-sidebar {
+    max-width: 100vw;
+  }
+
+  #quarto-sidebar .sidebar-menu-container {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  #quarto-sidebar .sidebar-item-toggle .bi,
+  #quarto-sidebar .sidebar-item-toggle:not(.sidebar-item-text) {
+    flex-shrink: 0;
+  }
+}
+
 .sidebar nav[role="doc-toc"] ul > li > a.active,
 .sidebar nav[role="doc-toc"] ul > li > ul > li > a.active {
   color: #0033A0 !important;
