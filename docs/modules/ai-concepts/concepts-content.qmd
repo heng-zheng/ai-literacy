@@ -201,7 +201,7 @@ In practice, vectors support tasks like semantic search, clustering, and recomme
 <figure class="course-figure">
     <img class="course-figure-img full-img"
         src="../../assets/images/embedding_projector.png"
-        alt="Embedding projector example">
+        alt="The Embedding Projector highlights “Kentucky” in the plot. The nearest words listed on the right include Tennessee, Iowa, and Arkansas.">
     <figcaption>
     <em>Embedding projector example</em>
     </figcaption>

@@ -99,7 +99,7 @@ Embeddings allow the model to compare and relate pieces of text. Tokens that app
 
 For example, words such as “library”, “archive”, and “collection” may appear close to each other in the embedding space.
 
-You may revisit the [vector example](https://heng-zheng.github.io/ai-literacy/concepts/ai-foundations/#vectors) using the [TensorFlow Embedding Projector](https://projector.tensorflow.org/). In that activity, each word is represented as a vector, which is a list of numbers. Embeddings use the same idea. In modern AI systems, an embedding is a vector used to represent a token or word so the model can compare pieces of text mathematically.
+You may revisit the [vector example](../ai-concepts/concepts-content.qmd#vectors) using the [TensorFlow Embedding Projector](https://projector.tensorflow.org/). In that activity, each word is represented as a vector, which is a list of numbers. Embeddings use the same idea. In modern AI systems, an embedding is a vector used to represent a token or word so the model can compare pieces of text mathematically.
 
 **Next-Token Prediction**
 

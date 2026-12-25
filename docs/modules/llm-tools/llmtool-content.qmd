@@ -274,7 +274,7 @@ Choose an informational query such as:
 <figure class="course-figure">
     <img class="course-figure-img full-img"
         src="../../assets/images/Google-ai-overview-20260322.png"
-        alt="Google AI overview example">
+        alt="Google results for “what is metadata in digital libraries,” with an AI-generated summary on the left and source cards on the right.">
     <figcaption>
     <em>Google AI overview example</em>
     </figcaption>

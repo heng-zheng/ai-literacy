@@ -22,14 +22,34 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  // Mount the live region before the search results change.
+  const searchStatus = document.createElement("div");
+  searchStatus.className = "visually-hidden";
+  searchStatus.setAttribute("role", "status");
+  const resultsObserver = new MutationObserver(() => {
+    const message = searchStatus.closest(".aa-DetachedOverlay")
+      ?.querySelector(".quarto-search-no-results")?.textContent.trim() ?? "";
+    if (searchStatus.textContent !== message) {
+      searchStatus.textContent = message;
+    }
+  });
+
   // Quarto's overlay can leave focus on the body when it is removed.
   let searchWasOpen = false;
   const searchObserver = new MutationObserver(() => {
-    const searchIsOpen = Boolean(document.querySelector(".aa-DetachedOverlay"));
-    if (searchWasOpen && !searchIsOpen && document.activeElement === document.body) {
-      document.querySelector("#quarto-search .aa-DetachedSearchButton")?.focus({ preventScroll: true });
+    const searchOverlay = document.querySelector(".aa-DetachedOverlay");
+    if (!searchWasOpen && searchOverlay) {
+      const searchPanel = searchOverlay.querySelector(".aa-DetachedContainer") ?? searchOverlay;
+      searchPanel.append(searchStatus);
+      resultsObserver.observe(searchOverlay, { childList: true, subtree: true, characterData: true });
+    } else if (searchWasOpen && !searchOverlay) {
+      resultsObserver.disconnect();
+      searchStatus.textContent = "";
+      if (document.activeElement === document.body) {
+        document.querySelector("#quarto-search .aa-DetachedSearchButton")?.focus({ preventScroll: true });
+      }
     }
-    searchWasOpen = searchIsOpen;
+    searchWasOpen = Boolean(searchOverlay);
   });
   searchObserver.observe(document.body, { childList: true });
 });
