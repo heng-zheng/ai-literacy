@@ -15,7 +15,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 ## Suggested Materials
 
-- Martin Frické, [*Artificial Intelligence: Foundations of Computational Agents*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), Chapters 11, 14, and 15
+- Martin Frické, [*Artificial Intelligence and Librarianship: Notes for Teaching*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), 3rd ed., Chapters 11, 14, and 15
 - [AI’s Role in Preserving Digital Archives](https://www.historica.org/blog/ais-role-in-preserving-digital-archives)
 - [Are Users of Digital Archives Ready for the AI Era? Obstacles to the Application of Computational Research Methods and New Opportunities](https://doi.org/10.1145/3631125)
 - [Combining AI tools with human validation to enrich cultural heritage metadata](https://pro.europeana.eu/post/combining-ai-tools-with-human-validation-to-enrich-cultural-heritage-metadata)

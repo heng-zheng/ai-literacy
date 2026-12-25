@@ -38,14 +38,12 @@ There are different levels of AI governance.
 
 Examples include:
 
-- [The United States's AI Action Plan](https://www.ai.gov/action-plan)
-- [OECD AI principles](https://www.oecd.org/en/topics/ai-principles.html)
-- [UNESCO AI recommendations](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics)
-- [The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/)
+- [America’s AI Action Plan (2025)](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf)
+- [OECD AI Principles](https://www.oecd.org/en/topics/ai-principles.html)
+- [UNESCO Recommendation on the Ethics of Artificial Intelligence](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics)
+- [European Union Artificial Intelligence Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
 
-These frameworks define general expectations such as transparency, fairness, privacy, and accountability.
-
-They guide national policies and organizational decisions, rather than regulating specific tools directly.
+The U.S. action plan sets federal policy priorities, while the OECD principles and UNESCO recommendation provide guidance on issues such as transparency, fairness, and accountability. The EU AI Act sets binding legal requirements, including prohibitions on certain AI practices and requirements for risk management and human oversight in high-risk AI systems.
 
 ### Institutional policies
 

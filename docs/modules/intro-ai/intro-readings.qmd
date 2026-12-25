@@ -14,7 +14,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 ## Suggested Materials
 
 - Mustafa Suleyman, [*What Is an AI Anyway?* (TED Talk)](https://www.youtube.com/watch?v=KKNCiRWd_j0)
-- Martin Frické, [*Artificial Intelligence: Foundations of Computational Agents*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), Chapter 1, Sections 1.1–1.4
+- Martin Frické, [*Artificial Intelligence and Librarianship: Notes for Teaching*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), 3rd ed., Chapter 1, Sections 1.1–1.4
 - WebJunction series on AI for public library staff:
     - [*Evolving technology: Using AI on the job*](https://www.webjunction.org/news/webjunction/using-ai-on-the-job.html)
     - [*How public libraries are teaching AI and digital literacy skills*](https://www.webjunction.org/news/webjunction/ai-programming-for-patrons.html)

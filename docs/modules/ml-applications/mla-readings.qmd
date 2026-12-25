@@ -13,7 +13,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 ## Suggested Materials
 
-- Martin Frické, [*Artificial Intelligence: Foundations of Computational Agents*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), Chapters 3, 8, 9
+- Martin Frické, [*Artificial Intelligence and Librarianship: Notes for Teaching*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), 3rd ed., Chapters 3, 8, 9
 - [Why Computer Vision Is a Hard Problem for AI](https://www.youtube.com/watch?v=YOKPo-I6cgs)
 
 - [AI unlocks ancient Dead Sea Scrolls mystery](https://www.bbc.com/news/world-middle-east-56842712)

@@ -160,8 +160,10 @@ https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg</div>
 
     <details class="image-source">
       <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY-SA 4.0)<br>
-https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_(3x4_cropped).jpg</div>
+      <div class="image-source-body">Marvin Minsky photograph, credited to Sethwoodworth.
+        <a href="https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_%283x4_cropped%29.jpg">Cropped version on Wikimedia Commons</a> ·
+        <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+      </div>
     </details>
   </figure>
 

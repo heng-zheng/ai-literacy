@@ -13,7 +13,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 ## Suggested Materials
 
-- Martin Frické, [*Artificial Intelligence: Foundations of Computational Agents*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), Chapters 4, 5, & 6
+- Martin Frické, [*Artificial Intelligence and Librarianship: Notes for Teaching*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), 3rd ed., Chapters 4, 5, & 6
 - [Google: Prompt engineering: overview and guide](https://cloud.google.com/discover/what-is-prompt-engineering)
 - [Wharton Generative AI Labs Prompt Library](https://www.notion.so/1b3dc3333315802a9e99cafedb321048?pvs=21)
 - [Prompt Engineering Guide](https://www.promptingguide.ai/). See the [introduction](https://www.promptingguide.ai/introduction) part and the [Prompting Techniques](https://www.promptingguide.ai/techniques) part. 

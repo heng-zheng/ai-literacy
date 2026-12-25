@@ -13,7 +13,7 @@ Please submit all graded work via Canvas. Participation requirements and grading
 
 ## Suggested Materials
 
-- Martin Frické, [*Artificial Intelligence: Foundations of Computational Agents*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), Chapter 1, Sections 1.5 & 1.7; Chapter 7, Sections 7.1 & 7.5
+- Martin Frické, [*Artificial Intelligence and Librarianship: Notes for Teaching*](https://softoption.us/sites/default/files/AIinLibrariesNotesForTeaching3rdEd.pdf), 3rd ed., Chapter 1, Sections 1.5 & 1.7; Chapter 7, Sections 7.1 & 7.5
 - DIKW Pyramid: [EBSCO article](https://www.ebsco.com/research-starters/library-and-information-science/dikw-pyramid), [Wikipedia page](https://en.wikipedia.org/wiki/DIKW_pyramid)
 - [Google Search documentation on ranking and results](https://developers.google.com/search/docs/fundamentals/how-search-works)
 - [The history of Amazon's recommendation algorithm](https://www.amazon.science/the-history-of-amazons-recommendation-algorithm)
