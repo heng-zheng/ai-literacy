@@ -397,13 +397,7 @@ In the era of generative AI, AI technologies are everywhere:
 - Video platforms such as YouTube use personalized recommendation systems and [generative AI features](https://support.google.com/youtube/answer/14110396?hl=en) that allow users to ask questions about videos.
 - Writing assistant tools, such as Grammarly, can help non-native speakers identify and correct grammatical issues.
 - [AI-powered chatbots](https://www.ibm.com/think/topics/ai-customer-service-chatbots) for customer support and FAQs. 
-- Generative AI models can create videos from text prompts, such as [OpenAI's Sora](https://openai.com/index/video-generation-models-as-world-simulators/).
-
-Prompt used for video generation ([Sora](https://sora.chatgpt.com/))
-
-``` { .text .copy }
-A welcome video set in a university classroom at the University of Kentucky. The Wildcat mascot walks into an AI literacy classroom, faces the students, and speaks clearly and calmly: “Welcome to the AI Literacy for Information Organizations course at the University of Kentucky. We’re excited to have you in this course. Let’s get started.” Professional academic tone, friendly and welcoming.
-```
+- Generative AI models such as [Google’s Veo](https://deepmind.google/models/veo/) can create videos from text prompts.
 
 ## AI in Information Professions
 
