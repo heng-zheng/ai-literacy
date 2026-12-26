@@ -229,6 +229,8 @@ LLMs can also produce answers that are confusing, inconsistent, or illogical eve
 
 An example is a prompt asking whether a person who lives very close to a car wash should walk there or drive there in order to wash a car. A human reader would quickly notice the practical problem in the question. A language model, however, may respond in a way that sounds reasonable at first but does not fully address the contradiction.
 
+I tested this question in a [ChatGPT 5.2 conversation](https://chatgpt.com/share/698ba40e-4ed0-8012-9625-bc27a60e6106). A [Yahoo article](https://creators.yahoo.com/lifestyle/story/i-asked-chatgpt-if-i-should-drive-or-walk-to-the-car-wash-to-get-my-car-washed--and-it-struggled-with-basic-logic-140000959.html) reports a separate test of the same scenario.
+
 These cases are useful reminders that fluent language does not always indicate sound reasoning.
 
 :::{.callout-tip title="Hands-on: Testing a simple logic prompt"}
@@ -409,7 +411,7 @@ In academic publishing, this issue is already reflected in policy. Many publishe
 
 The concerns discussed above are not the only ones. AI systems can also raise other issues that deserve attention, especially when they are adopted broadly across education, workplaces, and public communication.
 
-One concern is overreliance. Students or workers may begin using AI not only as a support tool, but as a default way of completing tasks, such as reading and writing. Excessive reliance on AI may lead to [psychosis](https://en.wikipedia.org/wiki/Chatbot_psychosis).
+One concern is overreliance. Students or workers may begin using AI not only as a support tool, but as a default way of completing tasks, such as reading and writing. Some reports have described [psychotic symptoms in connection with AI chatbot use](https://en.wikipedia.org/wiki/AI-induced_psychosis).
 
 Another concern is unequal language support. Many AI systems perform much better in high-resource languages such as English than in low-resource languages. For example, translation quality may be noticeably weaker, or search results may be less reliable. This can limit access and reduce the usefulness of AI tools for some users. As a result, AI may expand access in some settings while reinforcing inequality in others.
 

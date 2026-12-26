@@ -147,7 +147,7 @@ Think about:
 
 ### Meaning depends on context
 
-Context helps determine which meaning of a word is intended. Timothy B. Lee and Sean Trott give this example: “the word bank can refer to a financial institution or to the land next to a river.” ([Lee and Trott’s article](https://www.understandingai.org/p/large-language-models-explained-with))
+Context helps determine which meaning of a word is intended. In [their explanation of how language models work](https://www.understandingai.org/p/large-language-models-explained-with), Timothy B. Lee and Sean Trott note that “the word bank can refer to a financial institution or to the land next to a river.”
 
 Modern language models address this by generating context-dependent representations. The representation of a word changes depending on the surrounding words in the sentence.
 

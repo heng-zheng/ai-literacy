@@ -7,7 +7,9 @@ sidebar: modules
 
 ## What Is Artificial Intelligence?
 
-Defining artificial intelligence (AI) is not straightforward. AI is a rapidly evolving field, and definitions that were common in the 1990s may no longer fully apply in the 21st century. As noted in one of the most authoritative textbooks in the field, *Artificial Intelligence: A Modern Approach* by Peter Norvig and Stuart J. Russell, AI systems were previously understood as optimizing a predefined utility function supplied by their human designers. In more recent formulations, this assumption is relaxed: an AI system does not necessarily know the exact objectives it is meant to pursue. Instead, it may be uncertain about human goals and must learn what to optimize, while still behaving in an appropriate and responsible manner despite this uncertainty.
+Defining artificial intelligence (AI) is not straightforward. AI is a rapidly evolving field, and definitions that were common in the 1990s may no longer fully apply in the 21st century. In the [preface to the fourth edition of *Artificial Intelligence: A Modern Approach*](https://aima.cs.berkeley.edu/~russell/aima/global-Preface.pdf#page=7), Stuart Russell and Peter Norvig explain how their view of an AI system’s objective changed.
+
+> Previously we defined the goal of AI as creating systems that try to maximize expected utility, where the specific utility information—the objective—is supplied by the human designers of the system. Now we no longer assume that the objective is fixed and known by the AI system; instead, the system may be uncertain about the true objectives of the humans on whose behalf it operates. It must learn what to maximize and must function appropriately even while uncertain about the objective.
 
 I view AI as the practice of endowing machines with intelligence. However, what counts as “intelligence” itself remains a subject of ongoing debate in academia and is often intertwined with philosophical discussions. This lack of consensus helps explain why some researchers predict that artificial general intelligence (AGI) may arrive within a few years, while others argue that AGI is still a distant prospect.
 
@@ -15,7 +17,7 @@ Early definitions of AI can be traced back to the 1950s. In his paper “[Comput
 
 Other influential definitions of AI include that of John McCarthy, one of the pioneers of the field, who answered the question “[What is AI?](http://jmc.stanford.edu/artificial-intelligence/what-is-ai/index.html)” by stating: “It is the science and engineering of making intelligent machines, especially intelligent computer programs. It is related to the similar task of using computers to understand human intelligence, but AI does not have to confine itself to methods that are biologically observable.”
 
-In the preface to the second edition of *Artificial Intelligence: A Modern Approach*, Stuart Russell and Peter Norvig define AI as “the study of agents that receive percepts from the environment and perform actions.” ([Second-edition preface](https://aima.cs.berkeley.edu/2nd-ed/preface.html))
+In the [preface to the second edition of *Artificial Intelligence: A Modern Approach*](https://aima.cs.berkeley.edu/2nd-ed/preface.html), Stuart Russell and Peter Norvig define AI as “the study of agents that receive percepts from the environment and perform actions.”
 
 In public discourse, AI is often conflated with machine learning (ML). From the perspective of many AI researchers, however, ML is not equivalent to AI; rather, it is a subfield within AI. By the same logic, neural networks, deep learning, and even large language models are all sub-concepts within the broader domain of AI.
 
@@ -76,7 +78,7 @@ Transcribed from Kara Kennedy’s [*AI Literacy Framework*](https://kennedyhq.co
 **Artificial Intelligence: A Modern Approach**
 *Stuart Russell* & *Peter Norvig*
 
-*Artificial Intelligence: A Modern Approach* covers major AI concepts and approaches. Its authors’ website describes it as “the authoritative, most-used AI textbook, adopted by over 1500 schools.” ([Official textbook website](https://aima.eecs.berkeley.edu/))
+*Artificial Intelligence: A Modern Approach* covers major AI concepts and approaches. Its authors’ [website](https://aima.eecs.berkeley.edu/) describes it as “the authoritative, most-used AI textbook, adopted by over 1500 schools.”
 
 **Major AI Organizations and Research Communities**
 
@@ -84,13 +86,11 @@ Transcribed from Kara Kennedy’s [*AI Literacy Framework*](https://kennedyhq.co
 A premier scientific society in AI. AAAI organizes the annual AAAI Conference on Artificial Intelligence.
 
 - [International Joint Conference on Artificial Intelligence (IJCAI)](https://www.ijcai.org/)
-IJCAI is a nonprofit organization founded in 1969. It describes its conferences as “premier international gatherings of AI researchers and practitioners.” ([IJCAI](https://ijcai.org/), [organizational history](https://ijcai.org/aboutIJCAI/))
+IJCAI is a nonprofit organization [founded in 1969](https://ijcai.org/aboutIJCAI/). The IJCAI website describes its conferences as “premier international gatherings of AI researchers and practitioners.”
 
-- [Association for Computing Machinery (ACM)](https://www.acm.org/)
-The world’s largest educational and scientific computing society. ACM provides the ACM Digital Library and supports publications and conferences.
+- The [Association for Computing Machinery (ACM)](https://en.wikipedia.org/wiki/Association_for_Computing_Machinery) is an “international learned society for computing.” It provides the ACM Digital Library and supports publications and conferences.
 
-- [Institute of Electrical and Electronics Engineers (IEEE)](https://www.ieee.org/)
-The world’s largest technical professional organization, advancing technology for the benefit of humanity through publications, conferences, and standards.
+- The [Institute of Electrical and Electronics Engineers (IEEE)](https://en.wikipedia.org/wiki/Institute_of_Electrical_and_Electronics_Engineers) is a “professional organization for electrical engineering, electronics engineering, and related disciplines.” It publishes research and develops technical standards.
 
 ## A Brief History of AI
 
@@ -108,7 +108,7 @@ Introduces the **Imitation Game (Turing Test)** as an evaluation criterion for m
 ### 1956: Birth of AI as a Field
 
 **1956**  
-The Dartmouth Summer Research Project on Artificial Intelligence takes place in the summer of 1956. The organizers had already used the term *artificial intelligence* in their 1955 proposal for the workshop. ([1955 proposal](https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html), [Dartmouth history](https://ai.dartmouth.edu/our-story))
+The [Dartmouth Summer Research Project on Artificial Intelligence](https://ai.dartmouth.edu/our-story) takes place in the summer of 1956. The organizers had already used the term *artificial intelligence* in their [1955 proposal](https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html) for the workshop.
 
 Key figures include:  
 
