@@ -52,5 +52,36 @@ document.addEventListener("DOMContentLoaded", () => {
     searchWasOpen = Boolean(searchOverlay);
   });
   searchObserver.observe(document.body, { childList: true });
+
+  // Keep the search overlay's keyboard focus away from the obscured page.
+  document.addEventListener("keydown", (event) => {
+    if (event.isComposing || (event.key !== "Tab" && event.key !== "Escape")) return;
+
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    if (!overlay) return;
+
+    if (event.key === "Escape") {
+      const cancel = overlay.querySelector(".aa-DetachedCancelButton");
+      if (cancel) {
+        event.preventDefault();
+        event.stopPropagation();
+        cancel.click();
+      }
+      return;
+    }
+
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+
+    const tabbable = Array.from(overlay.querySelectorAll("a[href], button, input, select, textarea, [tabindex]"))
+      .filter((element) => element.tabIndex >= 0 && !element.matches(":disabled") &&
+        element.getClientRects().length > 0 && getComputedStyle(element).visibility === "visible");
+    const first = tabbable[0];
+    const last = tabbable[tabbable.length - 1];
+    const active = document.activeElement;
+    if (!first || (tabbable.includes(active) && active !== (event.shiftKey ? first : last))) return;
+
+    event.preventDefault();
+    (event.shiftKey ? last : first).focus();
+  }, true);
 });
 </script>
