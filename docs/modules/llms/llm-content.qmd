@@ -147,7 +147,7 @@ Think about:
 
 ### Meaning depends on context
 
-A single word can have multiple meanings depending on context. For example, a bank can refer to a financial institution or the side of a river.
+Context helps determine which meaning of a word is intended. Timothy B. Lee and Sean Trott give this example: “the word bank can refer to a financial institution or to the land next to a river.” ([Lee and Trott’s article](https://www.understandingai.org/p/large-language-models-explained-with))
 
 Modern language models address this by generating context-dependent representations. The representation of a word changes depending on the surrounding words in the sentence.
 

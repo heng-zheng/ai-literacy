@@ -196,7 +196,7 @@ Pattern-based recommendation does not mean that the system understands content i
 - Many share similar themes, methods, or citation patterns with the original article, even if keywords differ.
 
 **Key takeaway:**
-The system recommends items based on patterns across documents and user behavior, helping users discover relevant materials they did not explicitly search for.
+Google Scholar suggests using “Related articles” to “see closely related work.” Compare the suggested articles with your starting article and note what they have in common. ([Google Scholar Search Help](https://scholar.google.com/intl/en-us/scholar/help.html))
 
 :::
 

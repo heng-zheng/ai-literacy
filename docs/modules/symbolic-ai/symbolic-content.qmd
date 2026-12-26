@@ -591,8 +591,9 @@ One influential framework for analyzing arguments is the Toulmin model, proposed
     <details class="image-source">
       <summary>Image source</summary>
       <div class="image-source-body">
-        Image: Chiswick Chap, Wikimedia Commons (CC BY-SA 3.0)  
-        https://commons.wikimedia.org/wiki/File:Toulmin_Argument_Model.png
+        Toulmin argumentation example by Chiswick Chap.
+        <a href="https://commons.wikimedia.org/wiki/File:Toulmin_Argumentation_Example.gif">Original GIF on Wikimedia Commons</a>, converted to PNG.
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
       </div>
     </details>
   </figure>

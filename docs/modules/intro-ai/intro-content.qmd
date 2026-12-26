@@ -15,7 +15,7 @@ Early definitions of AI can be traced back to the 1950s. In his paper “[Comput
 
 Other influential definitions of AI include that of John McCarthy, one of the pioneers of the field, who answered the question “[What is AI?](http://jmc.stanford.edu/artificial-intelligence/what-is-ai/index.html)” by stating: “It is the science and engineering of making intelligent machines, especially intelligent computer programs. It is related to the similar task of using computers to understand human intelligence, but AI does not have to confine itself to methods that are biologically observable.”
 
-Another widely cited definition comes from *Artificial Intelligence: A Modern Approach*, which defines AI as “the study of agents that receive percepts from the environment and perform actions.”
+In the preface to the second edition of *Artificial Intelligence: A Modern Approach*, Stuart Russell and Peter Norvig define AI as “the study of agents that receive percepts from the environment and perform actions.” ([Second-edition preface](https://aima.cs.berkeley.edu/2nd-ed/preface.html))
 
 In public discourse, AI is often conflated with machine learning (ML). From the perspective of many AI researchers, however, ML is not equivalent to AI; rather, it is a subfield within AI. By the same logic, neural networks, deep learning, and even large language models are all sub-concepts within the broader domain of AI.
 
@@ -76,7 +76,7 @@ Transcribed from Kara Kennedy’s [*AI Literacy Framework*](https://kennedyhq.co
 **Artificial Intelligence: A Modern Approach**
 *Stuart Russell* & *Peter Norvig*
 
-Often regarded as the most influential textbook in artificial intelligence, AIMA provides a comprehensive overview of core AI concepts, paradigms, and methods. It is the authoritative, most-used AI textbook, adopted by over 1500 schools.
+*Artificial Intelligence: A Modern Approach* covers major AI concepts and approaches. Its authors’ website describes it as “the authoritative, most-used AI textbook, adopted by over 1500 schools.” ([Official textbook website](https://aima.eecs.berkeley.edu/))
 
 **Major AI Organizations and Research Communities**
 
@@ -84,7 +84,7 @@ Often regarded as the most influential textbook in artificial intelligence, AIMA
 A premier scientific society in AI. AAAI organizes the annual AAAI Conference on Artificial Intelligence.
 
 - [International Joint Conference on Artificial Intelligence (IJCAI)](https://www.ijcai.org/)
-A non-profit organization (founded in 1969) that runs IJCAI conferences. IJCAI conferences are premier international gatherings of AI researchers and practitioners.
+IJCAI is a nonprofit organization founded in 1969. It describes its conferences as “premier international gatherings of AI researchers and practitioners.” ([IJCAI](https://ijcai.org/), [organizational history](https://ijcai.org/aboutIJCAI/))
 
 - [Association for Computing Machinery (ACM)](https://www.acm.org/)
 The world’s largest educational and scientific computing society. ACM provides the ACM Digital Library and supports publications and conferences.
@@ -105,26 +105,10 @@ Alan Turing publishes *[On Computable Numbers](https://doi.org/10.1112/plms/s2-4
 Alan Turing publishes *[Computing Machinery and Intelligence](https://doi.org/10.1093/mind/LIX.236.433)*.  
 Introduces the **Imitation Game (Turing Test)** as an evaluation criterion for machine intelligence.
 
-<div class="figure-row size-sm">
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/Alan_turing_header.jpg"
-         alt="Alan Turing">
-    <figcaption><em>Alan Turing</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (Public Domain)<br>
-https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg</div>
-    </details>
-  </figure>
-</div>
-
 ### 1956: Birth of AI as a Field
 
 **1956**  
-The **[Dartmouth Summer Research Project on Artificial Intelligence](http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf)** is held.
+The Dartmouth Summer Research Project on Artificial Intelligence takes place in the summer of 1956. The organizers had already used the term *artificial intelligence* in their 1955 proposal for the workshop. ([1955 proposal](https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html), [Dartmouth history](https://ai.dartmouth.edu/our-story))
 
 Key figures include:  
 
@@ -134,53 +118,7 @@ Key figures include:
 
 Significance:  
 
-- First mention of **Artificial Intelligence**  
 - Established AI as a distinct field
-
-<div class="figure-row size-sm">
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/John_McCarthy_Stanford.jpg"
-         alt="John McCarthy">
-    <figcaption><em>John McCarthy</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY-SA 2.0)<br>
-https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg</div>
-    </details>
-  </figure>
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/Marvin_Minsky.jpg"
-         alt="Marvin Minsky">
-    <figcaption><em>Marvin Minsky</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Marvin Minsky photograph, credited to Sethwoodworth.
-        <a href="https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_%283x4_cropped%29.jpg">Cropped version on Wikimedia Commons</a> ·
-        <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
-      </div>
-    </details>
-  </figure>
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/C.E._Shannon.jpg"
-         alt="Claude E. Shannon">
-    <figcaption><em>Claude E. Shannon</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY 2.0)<br>
-https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069_(cropped).jpg</div>
-    </details>
-  </figure>
-
-</div>
 
 ### 1950s–1990s: Symbolic / Logic-Based AI
 
@@ -198,23 +136,6 @@ Well-known examples:
 - **Expert Systems in Industry (1970s–1980s)**: [MYCIN](https://en.wikipedia.org/wiki/Mycin) (a research medical expert system) and [XCON/R1](https://en.wikipedia.org/wiki/Xcon)    
 - **[Japan’s Fifth Generation Computer Systems Project](https://en.wikipedia.org/wiki/Fifth_Generation_Computer_Systems) (1982–1992)**: A national initiative focused on logic programming (e.g., Prolog) and symbolic AI, which failed to meet its goals despite substantial investment.  
 - **[IBM Deep Blue](https://www.ibm.com/history/deep-blue) (1997)**: A chess system that defeated world champion Garry Kasparov using symbolic AI.  
-
-<div class="figure-row size-sm">
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/Deep_Blue.jpg"
-         alt="IBM Deep Blue computer">
-    <figcaption><em>IBM Deep Blue</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY 2.0)<br>
-https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg</div>
-    </details>
-  </figure>
-
-</div>
 
 
 Limitations:  
@@ -241,82 +162,10 @@ Deep learning era (2000s–2010s):
 - Breakthroughs in areas such as computer vision, speech recognition, and machine translation.   
 - Examples include [AlphaGo](https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol) (2016) by DeepMind that defeated world champion Lee Sedol in Go, Advanced driver-assistance systems (e.g., [Tesla Autopilot](https://en.wikipedia.org/wiki/Tesla_Autopilot)), and [AlphaFold](https://en.wikipedia.org/wiki/AlphaFold) by DeepMind for protein structure predictions.  
 
-<div class="figure-row size-sm">
-
-  <figure class="course-figure">
-    <img class="course-figure-img logo-img"
-      src="../../assets/images/Alphago_logo.jpeg"
-      alt="AlphaGo logo">
-    <figcaption><em>AlphaGo</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (Public Domain)<br>
-https://commons.wikimedia.org/wiki/File:Alphago_logo_Reversed.svg</div>
-    </details>
-  </figure>
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/Lee_Se-dol_2012.jpg"
-         alt="Lee Sedol">
-    <figcaption><em>Lee Sedol</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY 3.0)<br>
-https://commons.wikimedia.org/wiki/File:Lee_Se-dol_2012.jpg</div>
-    </details>
-  </figure>
-
-  <figure class="course-figure">
-    <img class="course-figure-img logo-img"
-         src="../../assets/images/Tesla_Autopilot.jpg"
-         alt="Tesla Autopilot engaged on I-80 near Lake Tahoe">
-    <figcaption><em>Tesla Autopilot</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY-SA 4.0)<br>
-https://en.wikipedia.org/wiki/File:Tesla_Autopilot_engaged_on_I-80_near_Lake_Tahoe.jpg</div>
-    </details>
-  </figure>
-</div>
-
 - Advances in deep learning have been linked to Nobel Prize-winning achievements, including
 Geoffrey Hinton’s [2024 Nobel
 Prize in Physics](https://www.nobelprize.org/prizes/physics/2024/hinton/facts/) for artificial neural networks and
 Demis Hassabis’s [Nobel Prize in Chemistry](https://www.nobelprize.org/prizes/chemistry/2024/hassabis/facts/) for protein structure prediction.
-
-<div class="figure-row size-sm">
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/Demis_Hassabis.jpg"
-         alt="Demis Hassabis">
-    <figcaption><em>Demis Hassabis</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY-SA 4.0)<br>
-https://commons.wikimedia.org/wiki/File:Demis_Hassabis_in_2025_by_Christopher_Michel_A.jpg</div>
-    </details>
-  </figure>
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/Geoffrey_Hinton.jpg"
-         alt="Geoffrey E. Hinton">
-    <figcaption><em>Geoffrey E. Hinton</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY-SA 4.0)<br>
-https://commons.wikimedia.org/wiki/File:Geoffrey_E._Hinton,_2024_Nobel_Prize_Laureate_in_Physics_(cropped1).jpg</div>
-    </details>
-  </figure>
-
-</div>
 
 Limitations:  
 
@@ -334,23 +183,6 @@ However, progress was not instant. When the Transformer architecture was first i
 **2022–Present**
 
 Instead, the newly founded company OpenAI was among the first to successfully deploy large language models based on the Transformer architecture at scale. The release of ChatGPT marked the first instance of a large language model achieving widespread public adoption and commercial success.
-
-<div class="figure-row size-sm">
-
-  <figure class="course-figure">
-    <img class="course-figure-img"
-         src="../../assets/images/Mobile_phone_with_ChatGPT.jpg"
-         alt="Mobile phone with ChatGPT on keyboard">
-    <figcaption><em>ChatGPT on Mobile Phone</em></figcaption>
-
-    <details class="image-source">
-      <summary>Image source</summary>
-      <div class="image-source-body">Image: Wikimedia Commons (CC BY 2.0)<br>
-https://commons.wikimedia.org/wiki/File:Mobile_phone_with_ChatGPT_on_keyboard_(52916924616).jpg</div>
-    </details>
-  </figure>
-
-</div>
 
 
 Subsequent examples of large language models include Claude by Anthropic, Gemini by Google, and Grok by xAI. 
